@@ -1,33 +1,33 @@
 # 方鑫宣传片 · fx-promo
 
-**把手机里的几段素材，剪成一条能反复修改的宣传片。**
+**用手机里的素材，剪一条能改的宣传片。**
 
 `fx-promo` 是给 Codex 用的宣传片 Skill。给它产品照、实拍视频或软件录屏，它会帮你排分镜、列出缺拍的镜头。素材和工具齐备后，你会拿到 **MP4 和可修改的剪辑表**。
 
-**[▶ 看热门宣传片](https://fangx-ai.github.io/fx-promo/)**　·　[安装到 Codex](#安装)　·　[选我的行业](#从哪个行业开始)
+**[▶ 看热门原片](https://fangx-ai.github.io/fx-promo/)** · [安装到 Codex](#安装) · [12 个行业](#从哪个行业开始)
 
 [![冰美式广告的三格分镜。冰块特写、咖啡注入、整杯揭晓。点击查看拍摄清单。](docs/coffee/board.webp)](docs/coffee/README.md)
 
 **15 秒冰美式广告**　先让冰块占满屏幕，再让咖啡沿着冰面淌下。第 10 秒才露出整杯和店名。
 
-上图是 AI 分镜示意。[看参考原片](https://fangx-ai.github.io/fx-promo/#film-381) · [拿走手机拍摄清单和两版剪辑表](docs/coffee/README.md)
+AI 分镜示意 · [参考原片](https://fangx-ai.github.io/fx-promo/#film-381) · [拍摄清单与剪辑表](docs/coffee/README.md)
 
 ## 安装
 
-使用 Codex 且已安装 Node.js 的用户，在终端运行以下命令。装一次，所有项目都能用。
+需要 Codex 和 Node.js。在终端运行一次，所有项目都能用。
 
 ```bash
 npx -y skills add Fangx-AI/fx-promo --skill fx-promo -a codex -g
 ```
 
-重新打开项目，在 Codex 里输入 `$fx-promo`。**没准备素材也能先试**，复制下面这段话就能拿到一张拍摄清单。
+**没拍素材也能试。** 重新打开项目，把下面这段话发给 Codex，先拿到一张拍摄清单。
 
 ```text
-$fx-promo 我开了一家咖啡店，明天上新冰美式。
-只有一部手机，想拍一条 15 秒竖屏视频。
-只用三个镜头，最后 5 秒才露出整杯和店名。
-给我一张拍摄清单，写清手机放哪、拍什么、录几秒。
-先不生成视频。
+$fx-promo 明天店里上新冰美式。
+我用手机拍 15 秒竖片，只拍三个镜头。
+最后 5 秒才露出整杯和店名。
+先给我拍摄清单，写清每个镜头
+手机放哪、拍什么、录几秒。
 ```
 
 <details>
@@ -43,6 +43,8 @@ $fx-promo 我开了一家咖啡店，明天上新冰美式。
 
 </details>
 
+<a id="试试把一件产品拍出三个镜头"></a>
+
 ## 拍完以后，怎么改片
 
 把三段视频放进同一个项目，用 Codex 打开。下面两句话可以分两次发。实拍导出需要 [Python 和 FFmpeg](#导出与依赖)，先用无声版看节奏。
@@ -50,17 +52,19 @@ $fx-promo 我开了一家咖啡店，明天上新冰美式。
 **第一遍，定节奏**
 
 ```text
-$fx-promo 用项目里的三段实拍剪一条 15 秒竖片。
-冰块 3 秒，咖啡注入 7 秒，整杯和店名 5 秒。
-先检查素材时长和构图，缺什么就告诉我怎么补拍。
-先出无声版，保存 coffee.mp4 和 edit.json。
+$fx-promo 用三段实拍剪 15 秒竖片。
+冰块 3 秒，倒咖啡 7 秒，整杯 5 秒。
+先检查素材，缺什么告诉我怎么补拍。
+导出无声版 coffee.mp4，
+保留可改的剪辑表 edit.json。
 ```
 
 **第二遍，只改一个切点**
 
 ```text
-$fx-promo 开头的冰块少留 1 秒，倒咖啡多留 1 秒。
-第 10 秒照常切到整杯。保留原版，另存新版。
+$fx-promo 冰块少留 1 秒，
+倒咖啡多留 1 秒。
+第 10 秒照常切到整杯，另存新版。
 ```
 
 对照 [初版](docs/coffee/edit.json) 和 [改版](docs/coffee/edit-v2.json)，第一个切点从第 3 秒移到第 2 秒。两份剪辑表用测试视频导出后，都是 15 秒、450 帧，整杯镜头都从第 10 秒开始。
@@ -69,23 +73,25 @@ $fx-promo 开头的冰块少留 1 秒，倒咖啡多留 1 秒。
 
 **点行业拿制作和返修指令，点片名看参考作品。** 影片来自第三方创作者，供学习镜头设计。
 
-| 我要做 | 看一条片，学一个动作 |
+| 行业 | 参考片与拍法 |
 | --- | --- |
-| [餐饮上新](skills/fx-promo/references/industries/food.md) | [冰美式](https://fangx-ai.github.io/fx-promo/#film-381) · 最后才露整杯 |
-| [电商商品](skills/fx-promo/references/industries/commerce.md) | [LOUD 汽水](https://fangx-ai.github.io/fx-promo/#film-66) · 草图变成包装 |
-| [软件发布](skills/fx-promo/references/industries/software.md) | [Voca](https://fangx-ai.github.io/fx-promo/#film-105) · 一枚键帽串起三个画面 |
-| [企业介绍](skills/fx-promo/references/industries/company.md) | [Leverage](https://fangx-ai.github.io/fx-promo/#film-877) · 先让客户认出难题 |
-| [工厂展示](skills/fx-promo/references/industries/factory.md) | [灯具厂](https://fangx-ai.github.io/fx-promo/#film-lamp) · 跟一件产品到装箱 |
-| [汽车展示](skills/fx-promo/references/industries/auto.md) | [跑车环绕](https://fangx-ai.github.io/fx-promo/#film-892) · 绕车一圈不跳轴 |
-| [房产带看](skills/fx-promo/references/industries/property.md) | [Zillow](https://fangx-ai.github.io/fx-promo/#film-re) · 沿户型图走一遍 |
+| [餐饮](skills/fx-promo/references/industries/food.md) | [冰美式](https://fangx-ai.github.io/fx-promo/#film-381) · 最后才露整杯 |
+| [电商](skills/fx-promo/references/industries/commerce.md) | [LOUD 汽水](https://fangx-ai.github.io/fx-promo/#film-66) · 草图变成包装 |
+| [软件](skills/fx-promo/references/industries/software.md) | [Voca](https://fangx-ai.github.io/fx-promo/#film-105) · 一枚键帽串起全片 |
+| [企业](skills/fx-promo/references/industries/company.md) | [Leverage](https://fangx-ai.github.io/fx-promo/#film-877) · 先让客户认出难题 |
+| [制造](skills/fx-promo/references/industries/factory.md) | [灯具厂](https://fangx-ai.github.io/fx-promo/#film-lamp) · 跟一件产品到装箱 |
+| [汽车](skills/fx-promo/references/industries/auto.md) | [跑车环绕](https://fangx-ai.github.io/fx-promo/#film-892) · 绕车一圈不跳轴 |
+| [房产](skills/fx-promo/references/industries/property.md) | [Zillow](https://fangx-ai.github.io/fx-promo/#film-re) · 沿户型图走一遍 |
 | [酒店民宿](skills/fx-promo/references/industries/stay.md) | [Tahoe](https://fangx-ai.github.io/fx-promo/#film-bnb) · 从照片走进房间 |
-| [城市文旅](skills/fx-promo/references/industries/city.md) | [杭州](https://fangx-ai.github.io/fx-promo/#film-hz) · 用器物的弧线接桥拱 |
-| [教育课程](skills/fx-promo/references/industries/course.md) | [西语课](https://fangx-ai.github.io/fx-promo/#film-889) · 点杯咖啡学一句话 |
+| [文旅](skills/fx-promo/references/industries/city.md) | [杭州](https://fangx-ai.github.io/fx-promo/#film-hz) · 用器物的弧线接桥拱 |
+| [教育](skills/fx-promo/references/industries/course.md) | [西语课](https://fangx-ai.github.io/fx-promo/#film-889) · 点杯咖啡学一句话 |
 | [个人品牌](skills/fx-promo/references/industries/creator.md) | [频道预告](https://fangx-ai.github.io/fx-promo/#film-836) · 长节目剪出看点 |
-| [展会活动](skills/fx-promo/references/industries/event.md) | [机器人展台](https://fangx-ai.github.io/fx-promo/#film-expo) · 看同帖第二条 |
+| [展会](skills/fx-promo/references/industries/event.md) | [机器人展台](https://fangx-ai.github.io/fx-promo/#film-expo) · 看第二条的动线 |
 
 <details>
-<summary>复制两条现成指令，用在工厂展会或软件发布</summary>
+<summary>工厂展会和软件发布的示例指令</summary>
+
+<a id="换成你的公司"></a>
 
 **包装盒工厂 · 展会电视静音循环**
 
