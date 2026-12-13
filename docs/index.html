@@ -49,6 +49,14 @@ button.poster:hover .play{background:var(--lime);color:#101216;border-color:var(
 #cinema h1{font-size:36px;margin:7px 0}#cinema .bar button{font-size:13px;padding:7px 10px}.bar{gap:6px}.legend{align-items:start}#panel{max-height:none}#screen{height:auto;min-height:155px}#screen video{max-height:44dvh}.modalhead{position:sticky;top:0;background:#181b21;z-index:2}.end{font-size:14px}.top b{font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}button.poster img{transition:none}}
 #cinema .wall[data-hero="yes"] .tile:first-child{display:none}
+#screen{overflow:auto;display:block;min-width:0;align-self:center;height:auto;max-height:74dvh;background:#10151b;text-align:center}
+#screen .embed{margin:auto;width:100%;max-width:550px}
+#screen .player{display:block;width:100%;aspect-ratio:16/9;border:0}
+#screen video{display:block;background:black}
+#screen .fallback{padding:15px 0;color:var(--lime);font-weight:600}
+#screen .fallback img{display:block;max-width:100%;max-height:40dvh;margin:0 auto 12px}
+.pair{align-items:center}#screen .twitter-tweet{margin:0 auto!important}
+@media(max-width:700px){#screen{max-height:none;min-height:0}}
 @media(max-width:700px){.deck .badge{display:none}.bar{display:grid;grid-template-columns:repeat(5,1fr)}#cinema .bar button{padding:7px 2px;font-size:12px;white-space:nowrap}#cinema input{grid-column:span 3;min-width:0;width:100%}#cinema select{grid-column:span 2;width:100%;padding:8px}}
 </style></head>
 <body><div id="cinema"><div class="shell">
@@ -1299,13 +1307,35 @@ for(let b of $('bar').querySelectorAll('button')){b.classList.toggle('chosen',b.
 $('stat').textContent=list.length+' 条 · '+(q?'全库搜索':({'热门宣传片':'X 原帖数据，浏览量不等于播放量','官方延伸':'官方推广素材，制作方式未逐条确认','跨平台':'单独列出，不参与 X 排名','更多参考':'行业片、运镜和创意练习','全部':'含延伸案例，无数据的排在末尾'})[tab])
 $('wall').innerHTML=list.map((f,i)=>'<article class="tile">'+poster(f,i+1)+'<div><strong>'+esc(f.title)+'</strong><small>'+esc(f.handle)+'　·　'+(f.likes!=null?n(f.likes)+' 赞':f.metric||f.tag)+'</small><div class="end"><button data-id="'+f.id+'">'+(f.video?'看原片与指令':'查看制作指令')+'</button>'+link(f.url,'原帖')+'</div></div></article>').join('')||'<p>没有匹配的影片，试试“城市”“商品”或“软件”。</p>'
 }
+let widget
+function embed(f){
+const screen=$('screen'),fallback='<div class="fallback">'+(f.poster?'<img src="'+esc(f.poster)+'" alt="">':'')+link(f.url,'在原平台观看')+'</div>'
+if(location.protocol==='file:'&&f.video){
+ screen.innerHTML='<video controls playsinline preload="none" poster="'+esc(f.poster)+'" src="'+esc(f.video)+'"></video>'
+ let v=screen.querySelector('video');v.onerror=()=>{if(screen.contains(v))screen.innerHTML=fallback};v.play().catch(()=>{});return
+}
+if(f.more||f.id==='pol'){
+ screen.innerHTML='<iframe class="player" title="YouTube 原片" src="https://www.youtube.com/embed/'+(f.more?'DqJv5m-Tr6s':'6jlwy09uQfs?start=285')+'" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';return
+}
+if(!f.url.startsWith('https://x.com/')){screen.innerHTML=fallback;return}
+const box=document.createElement('div');box.className='embed'
+screen.innerHTML='<div class="fallback">正在加载 X 视频…　'+link(f.url,'打开原帖')+'</div>';screen.appendChild(box)
+if(!widget)widget=new Promise((res,rej)=>{
+ let s=document.createElement('script');s.src='https://platform.twitter.com/widgets.js';s.async=true
+ s.onload=()=>window.twttr?.ready?window.twttr.ready(res):rej();s.onerror=rej;document.head.appendChild(s)
+})
+const fail=()=>{if(screen.contains(box))screen.innerHTML=fallback}
+const t=setTimeout(fail,16000)
+widget.then(w=>{if(screen.contains(box))return w.widgets.createTweet(f.url.split('/').pop(),box,{dnt:true,theme:'dark',conversation:'none',align:'center',width:Math.min(screen.clientWidth,550)})})
+.then(node=>{clearTimeout(t);if(!node)return fail();if(screen.contains(box)){screen.querySelector('.fallback')?.remove();screen.scrollTop=0}}).catch(fail)
+}
 function openFilm(id){
 const f=films.find(a=>a.id===id);if(!f)return
 const text='$fx-promo 给【品牌或产品】做一条面向【观众】的【时长和画幅】宣传片。参考《'+f.title+'》的思路。'+f.tip+' 用我提供的素材重新设计。先列出缺的真实镜头，再交付可改的工程和 MP4，保留原文件。'
-$('screen').innerHTML=f.video?'<video controls playsinline preload="none" poster="'+esc(f.poster)+'" src="'+esc(f.video)+'"></video>':link(f.url,'在原平台观看')
-$('panel').innerHTML='<small>'+f.group+'　/　'+f.tag+'</small><h2 id="movieTitle">'+esc(f.title)+'</h2><p>'+esc(f.handle)+'<br>'+(f.views!=null?n(f.views)+' 浏览 · '+n(f.likes)+' 赞 · '+f.at+' 北京时间':f.metric||'原平台查看')+'</p><div class="links">'+link(f.url,'作者原帖')+(f.video?link(f.video,'单独播放'):'')+(f.more?link(f.more,'YouTube'):'')+'</div><p id="hint" role="status"></p>'+(f.seen?'<p>'+esc(f.seen)+'</p>':'')+(f.raw?'<b>'+esc(f.kind)+'</b><p>'+esc(f.raw)+'</p>':'')+'<b>方鑫版制作指令</b><div class="code" id="copyMe">'+esc(text)+'</div><button class="action" id="grab">复制指令</button>'
+ $('screen').replaceChildren()
+$('panel').innerHTML='<small>'+f.group+'　/　'+f.tag+'</small><h2 id="movieTitle">'+esc(f.title)+'</h2><p>'+esc(f.handle)+'<br>'+(f.views!=null?n(f.views)+' 浏览 · '+n(f.likes)+' 赞 · '+f.at+' 北京时间':f.metric||'原平台查看')+'</p><div class="links">'+link(f.url,'作者原帖')+(f.video&&location.protocol==='file:'?link(f.video,'单独播放'):'')+(f.more?link(f.more,'YouTube'):'')+'</div><p id="hint" role="status"></p>'+(f.seen?'<p>'+esc(f.seen)+'</p>':'')+(f.raw?'<b>'+esc(f.kind)+'</b><p>'+esc(f.raw)+'</p>':'')+'<b>方鑫版制作指令</b><div class="code" id="copyMe">'+esc(text)+'</div><button class="action" id="grab">复制指令</button>'
 $('viewer').showModal();$('viewer').scrollTop=0
-let v=$('screen').querySelector('video');if(v){v.onerror=()=>{$('hint').textContent='视频暂时无法载入，请点上方作者原帖。'};v.play().catch(()=>{})}
+ embed(f)
 $('grab').onclick=async()=>{try{await navigator.clipboard.writeText(text);$('grab').textContent='已复制'}catch{let r=document.createRange();r.selectNodeContents($('copyMe'));let sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);$('grab').textContent=document.execCommand('copy')?'已复制':'已全选，请手动复制'}}
 }
 $('viewer').onclose=()=>{let v=$('screen').querySelector('video');if(v){v.pause();v.removeAttribute('src');v.load()};$('screen').replaceChildren();if(location.hash.startsWith('#film-'))history.replaceState(null,'',location.href.split('#')[0])}
