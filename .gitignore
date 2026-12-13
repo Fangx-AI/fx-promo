@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+*.mp4
+*.wav
+*.zip
+.DS_Store
+.env
+.env.*

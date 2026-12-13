@@ -1,0 +1,4 @@
+interface:
+  display_name: "方鑫宣传片"
+  short_description: "把企业资料、产品实拍或城市素材剪成可修改的宣传片，检查画面与声音"
+  default_prompt: "用 $fx-promo 根据我的素材制作一条宣传片，保留可修改的工程。"

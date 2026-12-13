@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="zh"><meta charset="utf-8"><title>折光台灯 · 概念短片</title>
+<style>body{margin:0;background:#111;display:grid;place-items:center;height:100vh}canvas{width:min(100vw,177.777vh);display:block}</style>
+<canvas width="1600" height="900"></canvas><script>
+window.film={width:1600,height:900,fps:30,seconds:16}
+const c=document.querySelector('canvas'),g=c.getContext('2d'),pi=Math.PI
+const clamp=x=>Math.max(0,Math.min(1,x)),e=x=>(1-Math.cos(pi*clamp(x)))/2, mix=(a,b,f)=>a+(b-a)*f
+function stops(gr,colors){colors.forEach((co,i)=>gr.addColorStop(i/(colors.length-1),co));return gr}
+const linear=(x,y,X,Y,...col)=>stops(g.createLinearGradient(x,y,X,Y),col)
+function oval(x,y,w,h,f){g.fillStyle=f;g.beginPath();g.ellipse(x,y,w,h,0,0,pi*2);g.fill()}
+function rect(x,y,w,h,f,r=0){g.fillStyle=f;g.beginPath();g.roundRect(x,y,w,h,r);g.fill()}
+function glow(x,y,w,h,rgb,opacity){g.save();g.translate(x,y);g.scale(w,h);oval(0,0,1,1,stops(g.createRadialGradient(0,0,0,0,0,1),['rgba('+rgb+','+opacity+')','rgba('+rgb+',0)']));g.restore()}
+function type(s,x,y,size,co,weight=500,ls=0){g.fillStyle=co;g.font=weight+' '+size+'px "Segoe UI","Microsoft YaHei","PingFang SC",sans-serif';g.letterSpacing=ls+'px';g.fillText(s,x,y);g.letterSpacing='0px'}
+const gold=['#67310f','#b05215','#f99032','#ffd496','#e16c19','#8b3909','#31180f']
+function rod(x,y,X,Y,r){let d=Math.hypot(X-x,Y-y);g.save();g.translate(x,y);g.rotate(Math.atan2(Y-y,X-x));rect(-r,-r,d+r*2,2*r,linear(0,-r,0,r,...gold),r);rect(1,-r*.15,d-1,r*.22,'#67280780');g.restore()}
+function joint(x,y,r,ang){g.save();g.translate(x,y);g.rotate(ang)
+oval(0,0,r+2,r+2,'#351908');oval(0,0,r,r,linear(-r,-r,r,r,...gold));oval(0,0,r*.83,r*.83,'#4b2715')
+let br=g.createConicGradient(0,0,0);stops(br,['#f4ad6e','#874112','#ffd294','#7f3814','#f5a150','#f4ad6e']);oval(0,0,r*.78,r*.78,br)
+for(let i=0;i<60;i++){g.rotate(pi/30);rect(0,-r*.77,.8,r*.09,'#34190890')}
+oval(0,0,r*.45,r*.45,'#31241f');oval(0,0,r*.39,r*.39,linear(-r,0,r,r,'#443c36','#141513','#312d29'));rect(-r*.26,-1,r*.52,2,'#030505',1);g.restore()}
+function lamp(a,b,tilt,power){
+const x=1160,y=765,X=x+Math.cos(a)*303,Y=y-Math.sin(a)*303,U=X+Math.cos(b)*348,V=Y-Math.sin(b)*348
+glow(x-5,801,320,40,'0,0,0',.9)
+rect(x-160,775,320,25,linear(x-160,0,x+160,0,'#4b4f4d','#101416','#272627','#11161a','#06080a'),10)
+oval(x,778,160,24,linear(x-20,750,x,802,'#1e2325','#63625f','#272726','#101315'))
+oval(x,778,139,19,'#272624');rect(x-26,735,52,44,linear(x-26,0,x+26,0,...gold),6)
+rod(x,y-7,X,Y,14);rod(X,Y,U,V,12);joint(x,y-10,25,-a);joint(X,Y,34,a-b);joint(U,V,23,tilt)
+g.save();g.translate(U,V);g.rotate(tilt)
+rect(-9,-4,18,52,linear(-9,0,9,0,...gold),4)
+const shade=linear(-138,0,138,0,'#100e0b','#373331','#161718','#202325','#383738','#111517','#05090c')
+g.beginPath();g.moveTo(-36,19);g.lineTo(36,19);g.bezierCurveTo(99,22,122,92,134,134);g.lineTo(-134,134);g.bezierCurveTo(-122,92,-99,22,-36,19);g.fillStyle=shade;g.fill()
+rect(-39,19,78,7,linear(-39,0,39,0,...gold),3);rect(-136,131,272,7,linear(-136,0,136,0,...gold),3)
+oval(0,138,136,17,'#764021');oval(0,139,132,15,power>.03?'#fff2ca':'#3d362d')
+g.save();g.globalAlpha=power;glow(0,143,225,85,'255,191,96',.64);oval(0,139,128,13,'#fffbe8')
+g.beginPath();g.moveTo(-130,138);g.lineTo(-460,800);g.lineTo(460,800);g.lineTo(130,138);g.closePath();g.clip()
+rect(-470,138,940,700,linear(0,138,0,600,'#ffe3a043','#ffc36b18','#ffbb4400'));g.restore();g.restore()
+return [X,Y,U,V]}
+function copy(t,small,big,sub){g.save();g.globalAlpha=e(t/.55);g.translate(0,26*(1-e(t/.68)));type(small,110,327,20,'#f6a358',600,4);type(big,104,446,74,'#fff5e0',700,1);type(sub,111,518,27,'#d4cbbd',400,2);g.restore()}
+window.draw=function(t){
+const k=t<3?0:t<7?1:t<11?2:3, u=t-[0,3,7,11][k]
+let a=1.02+.29*e((t-3.3)/2.4),b=2.78-.49*e((t-3.3)/2.4),tilt=.42-.32*e((t-7.5)/2.5),power=.22+.78*e((t-7.5)/2.2)
+const X=1160+303*Math.cos(a),Y=765-303*Math.sin(a),U=X+348*Math.cos(b),V=Y-348*Math.sin(b)
+let scale=[4.5-.42*u,1.04-.018*u,2.12-.09*u,1-.012*u][k],cx=[X-90+9*u,830,U-138,820][k],cy=[Y-28-8*u,450,V+119,450][k]
+g.save();rect(0,0,1600,900,'#0a1016');glow(1190,380,1050,860,'56,77,91',.76);g.translate(800,450);g.scale(scale,scale);g.translate(-cx,-cy)
+glow(U-90,555,620,500,'255,168,72',power*.22)
+rect(-800,719,3500,1200,linear(0,719,0,940,'#363433','#211e1d','#090d11'))
+glow(U-450*tilt,784,578,68,'255,191,107',power*.94);glow(U-460*tilt,772,490,47,'255,226,171',power*.65)
+for(let i=0;i<116;i++)rect(-200,722+i**1.15,2900,.6,'#09090916')
+lamp(a,b,tilt,power);g.restore()
+rect(0,0,900,900,linear(0,0,900,0,'#080e15a8','#070d1300'))
+type('折 光',108,98,33,'#fff8ec',700,4);type('CONCEPT     /     01',1260,95,18,'#d3c8ba',500,3)
+if(k===0)copy(u,'PIVOT     01','一处转轴。','从这里，改变光的方向。')
+if(k===1)copy(u,'REACH     02','抬高一点。','给桌面多留一片光。')
+if(k===2)copy(u,'FOCUS     03','转个角度。','让光落在正在读的那一行。')
+if(k===3)copy(u,'DESK LAMP     /     01','折光台灯','为夜读，留一盏灯。')
+rect(110,808,250,2,'#ffffff36');rect(110,808,250*(t/16),2,'#ff9746')
+type('产品概念演示',1316,818,19,'#d2c5b8',400,4)
+rect(0,0,1600,900,'rgba(6,10,13,'+(0.35*(1-e(t/.22))+e((t-15.42)/.58))+')')
+}
+window.score=()=>{
+const sr=44100,n=sr*16,d=new Uint8Array(44+n*2),v=new DataView(d.buffer)
+function set(i,s){for(let j=0;j<s.length;j++)d[i+j]=s.charCodeAt(j)}
+set(0,'RIFF');v.setUint32(4,d.length-8,true);set(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,sr,true);v.setUint32(28,2*sr,true);v.setUint16(32,2,true);v.setUint16(34,16,true);set(36,'data');v.setUint32(40,n*2,true)
+let buf=new Float32Array(n),sin=Math.sin
+function note(t,m,l,amp,pl=0){let f=440*2**((m-69)/12)
+ for(let j=0;j<sr*l&&j+Math.floor(t*sr)<n;j++){let s=j/sr,h=2*pi*f*s;buf[Math.floor(t*sr)+j]+=amp*(1-Math.exp(-s*(pl?300:6)))*Math.exp(-s*(pl?2.45:.59))*e((l-s)/.4)*(sin(h)+.26*sin(h*2.002)+.1*sin(h*3.006))}}
+;[[0,38,57,62,64,69],[3,34,53,57,62,65],[7,41,57,60,65,67],[11,36,55,62,64,67],[14,38,57,62,64,69]].forEach(([t,m,...ch],i)=>{note(t,m,5,.25);ch.forEach((q,k)=>{note(t+.04*k,q,4,.059);note(t+k*.5,q+12,2.4,.113,1)});note(t+.75,ch[2]+12,2.2,.064,1);note(t+1.75,ch[0]+12,2,.085,1)})
+for(let i=0;i<n;i++){let t=i/sr,s=t%.5,y=t%1;let beat=.165*Math.exp(-y*13)*sin(2*pi*(47*y-1.9*Math.exp(-y*42)))+.033*Math.exp(-s*80)*sin(9000*s+sin(3100*s)*11);v.setInt16(44+2*i,28500*Math.tanh(buf[i]+beat)*e((16-t)/1.25),true)}
+let s='';for(let i=0;i<d.length;i+=8192)s+=String.fromCharCode(...d.subarray(i,i+8192));return btoa(s)}
+if(!location.search){let start=performance.now();function play(now){draw((now-start)/1000%16);requestAnimationFrame(play)}requestAnimationFrame(play)}
+</script></html>
