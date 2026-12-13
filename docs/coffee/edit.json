@@ -1,0 +1,9 @@
+{
+  "size": [1080, 1920],
+  "fps": 30,
+  "shots": [
+    {"src": "ice.mp4", "in": 0, "frames": 90, "fit": "cover"},
+    {"src": "pour.mp4", "in": 1, "frames": 210, "fit": "cover"},
+    {"src": "cup.mp4", "in": 0, "frames": 150, "fit": "cover"}
+  ]
+}
