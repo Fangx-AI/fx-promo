@@ -32,6 +32,25 @@ def check_docs():
     run("node", "--check", SKILL / "scripts/render.cjs")
 
 
+def check_gallery():
+    html = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+    items = json.loads(re.search(r'<script id="film-data"[^>]*>(.*?)</script>', html, re.S)[1])
+    assert len(items) == len({x["id"] for x in items}) == 79
+    assert len({x["video"] for x in items if x.get("video")}) == 67
+    hot = [x for x in items if x["group"] == "热门宣传片"]
+    assert len(hot) == 24 and min(x["views"] for x in hot) >= 10000
+    assert all(x["at"] and x["likes"] >= 0 and x["video"] for x in hot)
+    assert [x["views"] for x in hot] == sorted((x["views"] for x in hot), reverse=True)
+    ref = (SKILL / "references/films.md").read_text(encoding="utf-8")
+    assert all(x["url"] in ref and x["tip"] in ref for x in hot)
+    notes = (ROOT / "docs/films.md").read_text(encoding="utf-8")
+    assert all(x["url"] in notes and '#film-' + x["id"] in notes for x in items)
+    for x in items:
+        if x.get("video"):
+            assert x["video"].startswith("https://video.twimg.com/")
+            assert x["poster"].startswith("https://pbs.twimg.com/")
+
+
 def check_cut(folder):
     clip, spec, out = [folder / name for name in ["input.mp4", "cut.json", "out.mp4"]]
     run("ffmpeg", "-loglevel", "error", "-f", "lavfi", "-i",
@@ -52,6 +71,7 @@ def check_cut(folder):
 
 if __name__ == "__main__":
     check_docs()
+    check_gallery()
     with tempfile.TemporaryDirectory() as folder:
         check_cut(Path(folder))
     print("OK: links, 12 industries, case index, renderer syntax, cut timing and overwrite guard")

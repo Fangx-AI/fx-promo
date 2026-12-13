@@ -1,16 +1,24 @@
 # 方鑫宣传片 · fx-promo
 
-把公司介绍、商品照片或软件录屏交给 Codex，让它选镜头、排节奏、做出可修改的宣传片。附 **12 个行业的制作与返修指令**，以及从 28 条 X 帖子整理的 29 个案例。
+**[▶ 进入 Astra 宣传片放映室](https://fangx-ai.github.io/fx-promo/)**　·　[分组片单](docs/films.md)　·　[安装 Skill](#安装)　·　[12 行业指令](docs/cases.md)　·　[实战答疑群](https://github.com/Fangx-AI/fangxin-skills#fangxin实战答疑群)
 
-[安装 Skill](#安装) · [看行业案例](docs/cases.md) · [下载可筛选案例库](https://github.com/Fangx-AI/fx-promo/releases/download/v0.1.0/cases.html) · [方鑫 Skills](https://github.com/Fangx-AI/fangxin-skills) · [微信实战答疑群](https://github.com/Fangx-AI/fangxin-skills#fangxin实战答疑群)
+从一张户型图做带看，从一张草图做汽水广告，从一枚键帽讲清一个 App。点封面看原片，挑一种拍法，让 Codex 用你的素材交付可改的宣传片。
 
-![折光台灯概念动画，展示灯臂抬起、灯头转动与光斑变化](docs/preview.gif)
+| 官方发布 | 房源带看 | 视觉名片 |
+|:---:|:---:|:---:|
+| <a href="https://fangx-ai.github.io/fx-promo/#film-0"><img src="https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg" alt="OpenAI 发布片" height="150"></a><br>**[▶ OpenAI 发布片](https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4)**<br>[@OpenAI](https://x.com/OpenAI/status/2131466959531442389) · 14,844,188 浏览 | <a href="https://fangx-ai.github.io/fx-promo/#film-re"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605771993718784/img/gHEnhysn52Gsgl5X.jpg" alt="Zillow 房源漫游" height="150"></a><br>**[▶ Zillow 房源漫游](https://video.twimg.com/amplify_video/2131605771993718784/vid/avc1/540x960/6uqmavrdQiMeJyVl.mp4?tag=29)**<br>[@venturetwins](https://x.com/venturetwins/status/2131605814012154240) · 204,234 浏览 | <a href="https://fangx-ai.github.io/fx-promo/#film-20"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487703510523904/img/PaRDKIz5_lOjjfhF.jpg" alt="Astra 卡牌" height="150"></a><br>**[▶ Astra 卡牌](https://video.twimg.com/amplify_video/2131487703510523904/vid/avc1/1080x1080/Qv6Nq06EDXKxhW5H.mp4)**<br>[@rohit3a](https://x.com/rohit3a/status/2131487814206493130) · 163,824 浏览 |
 
-**试着改一句话**　“灯头转动慢一秒，音乐别动，第 11 秒照常切全景。”
+| 电商包装 | App 发布 | 城市文旅 |
+|:---:|:---:|:---:|
+| <a href="https://fangx-ai.github.io/fx-promo/#film-66"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500757589401600/img/FiBRBCSL06f4z3Na.jpg" alt="LOUD 柠檬汽水" height="150"></a><br>**[▶ LOUD 柠檬汽水](https://video.twimg.com/amplify_video/2131500757589401600/vid/avc1/1080x1350/jWvMrBBkDOw6ZiE_.mp4)**<br>[@gregisenberg](https://x.com/gregisenberg/status/2131501087408407006) · 96,206 浏览 | <a href="https://fangx-ai.github.io/fx-promo/#film-105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481831010660352/img/smnZ3TixdA9T2LAj.jpg" alt="Voca 键盘" height="150"></a><br>**[▶ Voca 键盘](https://video.twimg.com/amplify_video/2131481831010660352/vid/avc1/1920x1080/Dcdfi3c09pYDTcVD.mp4)**<br>[@viticci](https://x.com/viticci/status/2131481874816278683) · 33,591 浏览 | <a href="https://fangx-ai.github.io/fx-promo/#film-hz"><img src="https://pbs.twimg.com/media/HZVAa-BbIAAR_yy.jpg" alt="杭州 30 秒" height="150"></a><br>**[▶ 杭州 30 秒](https://video.twimg.com/amplify_video/2131680830724657152/vid/avc1/1280x720/WXWIRvMxTZ4RcmWH.mp4)**<br>[@Elleelledu](https://x.com/Elleelledu/status/2131686799483548040) · 22,652 浏览 |
 
-[看原版 MP4](https://github.com/Fangx-AI/fx-promo/releases/download/v0.1.0/lamp.mp4)　｜　[看修改版 MP4](https://github.com/Fangx-AI/fx-promo/releases/download/v0.1.0/lamp-slow.mp4)　｜　[看动画和配乐源码](skills/fx-promo/assets/study.html)
+| 工具广告 | 创意软件 | 咖啡门店 |
+|:---:|:---:|:---:|
+| <a href="https://fangx-ai.github.io/fx-promo/#film-592"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131530580244209664/pu/img/MwtHYnw0ILbUkvh3.jpg" alt="MergeMate" height="150"></a><br>**[▶ MergeMate](https://video.twimg.com/ext_tw_video/2131530580244209664/pu/vid/avc1/1280x720/NfoBNXsVD1j2hLKg.mp4?tag=12)**<br>[@mergemate_ai](https://x.com/mergemate_ai/status/2131530640851964396) · 97,826 浏览 | <a href="https://fangx-ai.github.io/fx-promo/#film-874"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544282443988992/img/xtZHfYhs--CMTDQw.jpg" alt="Higgsfield" height="150"></a><br>**[▶ Higgsfield](https://video.twimg.com/amplify_video/2131544282443988992/vid/avc1/1920x1080/0Zlkv0Dpma7hx-B_.mp4)**<br>[@baran__robin](https://x.com/baran__robin/status/2131546810984603878) · 63,978 浏览 | <a href="https://fangx-ai.github.io/fx-promo/#film-381"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549926006091776/img/p3nd6-vaGaogLvZs.jpg" alt="冰美式广告" height="150"></a><br>**[▶ 冰美式广告](https://video.twimg.com/amplify_video/2131549926006091776/vid/avc1/1080x1920/1O7-m2hNxAtCCgPZ.mp4)**<br>[@shenfanlaogou](https://x.com/shenfanlaogou/status/2131550071242281022) · 10,720 浏览 |
 
-两版都是 16 秒。从第 7.5 秒开始，原版转动 2.5 秒，修改版转动 3.5 秒。两版音轨相同。折光台灯为虚构产品，画面用 Canvas 绘制，配乐由代码合成。
+放映室收录 **24 条 X 原帖浏览过万的作品、8 条官方延伸视频、7 条跨平台资料和 40 条其他参考**。可按浏览量或点赞数排序，搜索行业，复制改写指令。也可[下载单文件版](https://github.com/Fangx-AI/fx-promo/releases/download/v0.2.0/cases.html)，看片需联网。
+
+以上为第三方作品，供研究镜头和节奏。浏览量取自 2026 年 12 月 12–13 日的原帖快照，不能当成播放量。作品与本 Skill 的实际输出有区别。部分使用混合工具，详见[来源与筛选范围](docs/films.md)。
 
 ## 安装
 
@@ -20,17 +28,21 @@
 npx -y skills add Fangx-AI/fx-promo --skill fx-promo -a codex -g
 ```
 
-也可以[下载独立 Skill 包](https://github.com/Fangx-AI/fx-promo/releases/download/v0.1.0/fx-promo.zip)，把解压后的 `fx-promo` 文件夹放进项目的 `.agents/skills/` 目录。检查 `.agents/skills/fx-promo/SKILL.md` 是否存在，重新打开项目后在 Codex 中输入 `$fx-promo`。
+也可以[下载独立 Skill 包](https://github.com/Fangx-AI/fx-promo/releases/download/v0.2.0/fx-promo.zip)，把解压后的 `fx-promo` 文件夹放进项目的 `.agents/skills/` 目录。检查 `.agents/skills/fx-promo/SKILL.md` 是否存在，重新打开项目后在 Codex 中输入 `$fx-promo`。
 
-### 先跑一个不需要自备素材的例子
+### 试试把一件产品拍出三个镜头
 
 ```text
-$fx-promo 把自带的 assets/study.html 复制到当前项目里，做一版新的台灯宣传片。
-把灯头从第 7.5 秒开始的转动延长 1 秒，第 11 秒照常切全景。
-音乐、文字、画幅和总时长不变。请检查依赖，输出预览 HTML 和 MP4，保留原版。
+$fx-promo 参考 LOUD 的包装广告，给我的茶饮做 15 秒竖片。
+前 3 秒拍一滴水沿杯壁往下落，接杯底的圆，再切到俯拍茶汤的圆。
+第 10 秒拉远，让人看清整杯。最后两秒用原图展示店名和地址。
+先检查素材目录，缺的镜头告诉我怎么补拍。交付可修改工程和 MP4。
 ```
 
-### 再换成你的公司
+[查看 24 种热门拍法](skills/fx-promo/references/films.md)
+
+### 换成你的公司
+
 
 ```text
 $fx-promo 我们是包装盒工厂，要在展会电视上循环播放 20 秒横版视频。
@@ -71,7 +83,7 @@ node skills/fx-promo/scripts/render.cjs skills/fx-promo/assets/study.html demo.m
 
 [剪辑表格式与导出说明](skills/fx-promo/references/export.md) · [本地检查脚本](tests/check.py)
 
-当前已跑通台灯动画与实拍素材混剪测试。12 个行业提供分镜参考和检查方法，尚未逐一制作商业成片。用生成式工具前请检查素材授权与隐私，仅执行自己信任的代码。
+已验证本地动画导出与素材混剪。内置台灯仅用作渲染测试。12 个行业提供分镜参考和检查方法，尚未逐一制作商业成片。用生成式工具前请检查素材授权与隐私，仅执行自己信任的代码。
 
 ## 遇到问题
 
