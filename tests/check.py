@@ -41,6 +41,16 @@ def check_gallery():
     generate = runpy.run_path(str(script))["generate"]
     data = json.loads((ROOT / "data/films.json").read_text(encoding="utf-8"))
     assert items == [{k: v for k, v in x.items() if k != "card"} for x in data["films"]]
+    helper = html[html.index("function youtubeEmbed("):html.index("function embed(f)")]
+    run("node", "-e", helper + """
+        const assert = require('node:assert/strict');
+        const url = 'https://www.youtube.com/embed/ABCDEFGHIJK';
+        assert.equal(youtubeEmbed('https://www.youtube.com/watch?v=ABCDEFGHIJK&t=285s'), url+'?start=285');
+        assert.equal(youtubeEmbed('https://youtu.be/ABCDEFGHIJK?t=4m45s'), url+'?start=285');
+        assert.equal(youtubeEmbed(url), url);
+        assert.equal(youtubeEmbed('https://example.org/watch?v=ABCDEFGHIJK'), '');
+        assert.equal(youtubeEmbed('https://youtu.be/wrong'), '');
+    """)
     videos = [x["video"] for x in items if x.get("video")]
     assert len(videos) == len(set(videos))
     try:

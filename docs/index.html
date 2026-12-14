@@ -1308,14 +1308,30 @@ $('stat').textContent=list.length+' 条 · '+(q?'全库搜索':({'热门宣传�
 $('wall').innerHTML=list.map((f,i)=>'<article class="tile">'+poster(f,i+1)+'<div><strong>'+esc(f.title)+'</strong><small>'+esc(f.handle)+'　·　'+(f.likes!=null?n(f.likes)+' 赞':f.metric||f.tag)+'</small><div class="end"><button data-id="'+f.id+'">'+(f.video?'看原片与指令':'查看制作指令')+'</button>'+link(f.url,'原帖')+'</div></div></article>').join('')||'<p>没有匹配的影片，试试“城市”“商品”或“软件”。</p>'
 }
 let widget
+function youtubeEmbed(value){
+ let url
+ try{url=new URL(value)}catch{return ''}
+ if(url.protocol!=='https:')return ''
+ const host=url.hostname.replace(/^(www|m)\./,'')
+ const [,kind,clip]=url.pathname.split('/')
+ let id
+ if(host==='youtu.be')id=kind
+ else if(host==='youtube.com')id=kind==='watch'?url.searchParams.get('v'):['shorts','embed','live'].includes(kind)?clip:''
+ if(!id||!/^[a-zA-Z0-9_-]{11}$/.test(id))return ''
+ const time=url.searchParams.get('start')||url.searchParams.get('t')||''
+ const parts=time.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/)
+ const start=parts?Number(parts[1]||0)*3600+Number(parts[2]||0)*60+Number(parts[3]||0):0
+ return 'https://www.youtube.com/embed/'+id+(Number.isSafeInteger(start)&&start>0?'?start='+start:'')
+}
 function embed(f){
 const screen=$('screen'),fallback='<div class="fallback">'+(f.poster?'<img src="'+esc(f.poster)+'" alt="">':'')+link(f.url,'在原平台观看')+'</div>'
 if(location.protocol==='file:'&&f.video){
  screen.innerHTML='<video controls playsinline preload="none" poster="'+esc(f.poster)+'" src="'+esc(f.video)+'"></video>'
  let v=screen.querySelector('video');v.onerror=()=>{if(screen.contains(v))screen.innerHTML=fallback};v.play().catch(()=>{});return
 }
-if(f.more||f.id==='pol'){
- screen.innerHTML='<iframe class="player" title="YouTube 原片" src="https://www.youtube.com/embed/'+(f.more?'DqJv5m-Tr6s':'6jlwy09uQfs?start=285')+'" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';return
+const player=youtubeEmbed(f.more)||youtubeEmbed(f.url)
+if(player){
+ screen.innerHTML='<iframe class="player" title="YouTube 原片" src="'+player+'" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';return
 }
 if(!f.url.startsWith('https://x.com/')){screen.innerHTML=fallback;return}
 const box=document.createElement('div');box.className='embed'
@@ -1334,18 +1350,30 @@ const f=films.find(a=>a.id===id);if(!f)return
 const text='$fx-promo 给【品牌或产品】做一条面向【观众】的【时长和画幅】宣传片。参考《'+f.title+'》的思路。'+f.tip+' 用我提供的素材重新设计。先列出缺的真实镜头，再交付可改的工程和 MP4，保留原文件。'
  $('screen').replaceChildren()
 $('panel').innerHTML='<small>'+f.group+'　/　'+f.tag+'</small><h2 id="movieTitle">'+esc(f.title)+'</h2><p>'+esc(f.handle)+'<br>'+(f.views!=null?n(f.views)+' 浏览 · '+n(f.likes)+' 赞 · '+f.at+' 北京时间':f.metric||'原平台查看')+'</p><div class="links">'+link(f.url,'作者原帖')+(f.video&&location.protocol==='file:'?link(f.video,'单独播放'):'')+(f.more?link(f.more,'YouTube'):'')+'</div><p id="hint" role="status"></p>'+(f.seen?'<p>'+esc(f.seen)+'</p>':'')+(f.raw?'<b>'+esc(f.kind)+'</b><p>'+esc(f.raw)+'</p>':'')+'<b>方鑫版制作指令</b><div class="code" id="copyMe">'+esc(text)+'</div><button class="action" id="grab">复制指令</button>'
-$('viewer').showModal();$('viewer').scrollTop=0
+if(!$('viewer').open)$('viewer').showModal()
+$('viewer').scrollTop=0
  embed(f)
 $('grab').onclick=async()=>{try{await navigator.clipboard.writeText(text);$('grab').textContent='已复制'}catch{let r=document.createRange();r.selectNodeContents($('copyMe'));let sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);$('grab').textContent=document.execCommand('copy')?'已复制':'已全选，请手动复制'}}
 }
-$('viewer').onclose=()=>{let v=$('screen').querySelector('video');if(v){v.pause();v.removeAttribute('src');v.load()};$('screen').replaceChildren();if(location.hash.startsWith('#film-'))history.replaceState(null,'',location.href.split('#')[0])}
+$('viewer').onclose=()=>{if($('viewer').open)return;let v=$('screen').querySelector('video');if(v){v.pause();v.removeAttribute('src');v.load()};$('screen').replaceChildren();if(location.hash.startsWith('#film-')&&films.some(f=>f.id===location.hash.slice(6)))history.replaceState(null,'',location.href.split('#')[0])}
 $('dismiss').onclick=()=>$('viewer').close()
-$('cinema').onclick=e=>{let b=e.target.closest('[data-id]');if(b)openFilm(b.dataset.id)}
-$('start').onclick=()=>openFilm('0')
+function selectFilm(id){
+ const hash='#film-'+id
+ if(location.hash===hash)openFilm(id)
+ else location.hash=hash
+}
+function syncFilm(){
+ const id=location.hash.startsWith('#film-')?location.hash.slice(6):''
+ if(films.some(f=>f.id===id))openFilm(id)
+ else if($('viewer').open)$('viewer').close()
+}
+$('cinema').onclick=e=>{let b=e.target.closest('[data-id]');if(b)selectFilm(b.dataset.id)}
+$('start').onclick=()=>selectFilm('0')
 $('query').oninput=$('order').onchange=draw
 
 document.querySelector('a[href="#about"]').onclick=()=>$('about').open=true
-draw();if(location.hash.startsWith('#film-'))openFilm(location.hash.slice(6))
+window.addEventListener('hashchange',syncFilm)
+draw();syncFilm()
 })()
 </script>
 <main><div id="industry"><a href="#cinema">回到片单 ↑</a><h2>12 个行业的制作与返修</h2><p>29 条案例笔记与放映室部分重叠。展开行业指令，按自己的素材改写。</p></div><nav id="nav"></nav><div class="controls"><input id="find" type="search" aria-label="搜索" placeholder="搜品牌、作者、画面，例如 灯具、冰块、转场"><select aria-label="按证据筛选" id="filter"><option value="all">全部证据</option><option value="short">公开短指令或首轮（7）</option><option value="part">仅有指令节选（3）</option><option value="seen">抽帧检查过（26）</option><option value="text">只核对文字（3）</option></select><span id="count"></span></div>
