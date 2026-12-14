@@ -1,0 +1,1607 @@
+{
+  "films": [
+    {
+      "id": "0",
+      "group": "热门宣传片",
+      "tag": "官方发布",
+      "title": "OpenAI · Astra 官方发布片",
+      "tip": "让同一条曲线从海面变成声波，最后落在产品上。只给一个镜头留长停顿，结尾再接回开头。",
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "handle": "@OpenAI",
+      "sec": 129,
+      "views": 14844188,
+      "likes": 82909,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4",
+      "poster": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+      "industry": "展会活动",
+      "seen": "约 8 秒地球、40 秒网格、57 秒鲸、73 秒手绘、89 秒水下、121 秒赛车。可借鉴同一母题跨媒介转场。",
+      "more": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+      "card": {
+        "label": "官方发布"
+      }
+    },
+    {
+      "id": "2",
+      "group": "官方延伸",
+      "tag": "官方",
+      "title": "OpenAI Developers · 开发者版总览",
+      "tip": "让同一个任务依次经历需求、运行、交付，最后把三个真实结果排在同一画面里。",
+      "url": "https://x.com/OpenAIDevs/status/2131467777986945381",
+      "handle": "@OpenAIDevs",
+      "sec": 76,
+      "views": 1906838,
+      "likes": 10760,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4?tag=16",
+      "poster": "https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg",
+      "card": {
+        "label": "开发者版"
+      }
+    },
+    {
+      "id": "13",
+      "group": "更多参考",
+      "tag": "科幻概念",
+      "title": "科幻概念片 · 世界观展示",
+      "tip": "从一道门或一块窗户向外展开世界，用同一光源串起三个尺度。它适合学习空间揭晓。",
+      "url": "https://x.com/davis7/status/2131482130106773628",
+      "handle": "@davis7",
+      "sec": 172,
+      "views": 1220564,
+      "likes": 5469,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131474850430803968/vid/avc1/3840x2160/L6apaRaLcaEkwkj8.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131474850430803968/img/xU4ScYseW2Dnz86M.jpg",
+      "card": {
+        "label": "科幻世界"
+      }
+    },
+    {
+      "id": "8",
+      "group": "官方延伸",
+      "tag": "官方",
+      "title": "OpenAI · 声音怎样改变画面理解",
+      "tip": "同一画面先静音再开声。第二次只标出声音带来的新信息，让观众自己比较。",
+      "url": "https://x.com/OpenAI/status/2131478217202823298",
+      "handle": "@OpenAI",
+      "sec": 75,
+      "views": 933127,
+      "likes": 6497,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131477596219289600/vid/avc1/1920x1080/Gi2SmQnTA5S66VSE.mp4",
+      "poster": "https://pbs.twimg.com/media/HZSqgcpa8AAqene.jpg",
+      "card": {
+        "label": "声画同步"
+      }
+    },
+    {
+      "id": "6",
+      "group": "官方延伸",
+      "tag": "官方",
+      "title": "ChatGPT · 上线短片",
+      "tip": "先让一个小元素从黑场中出现，逐渐聚成产品轮廓，到最后才交代版本名与使用入口。",
+      "url": "https://x.com/ChatGPT/status/2131482018211140040",
+      "handle": "@ChatGPT",
+      "sec": 49,
+      "views": 604628,
+      "likes": 9319,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131481596868100097/vid/avc1/1920x1080/NVwDE_RBUPKx-x_w.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131481596868100097/img/26dhyxruuT2GZR5m.jpg",
+      "card": {
+        "label": "上线短片"
+      }
+    },
+    {
+      "id": "22",
+      "group": "官方延伸",
+      "tag": "官方",
+      "title": "OpenAI · 从工作场景到上线信息",
+      "tip": "先用真实文件和交付物说明能做什么，再给出使用入口。具体价格和额度必须以核准资料为准。",
+      "url": "https://x.com/OpenAI/status/2131479599213351401",
+      "handle": "@OpenAI",
+      "sec": 40,
+      "views": 300946,
+      "likes": 2090,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131479321923690496/vid/avc1/1920x1080/i6-R4LoY8s6z1yWl.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131479321923690496/img/V9qqBonIB1wIO41l.jpg",
+      "card": {
+        "label": "工作场景"
+      }
+    },
+    {
+      "id": "17",
+      "group": "官方延伸",
+      "tag": "官方",
+      "title": "ChatGPT · 社区作品展示",
+      "tip": "按动作方向连接不同创作者的镜头。给每段授权素材标清作者，片尾只保留一个投稿入口。",
+      "url": "https://x.com/ChatGPT/status/2131516978896703535",
+      "handle": "@ChatGPT",
+      "sec": 60,
+      "views": 264882,
+      "likes": 4584,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131516150018404352/vid/avc1/1920x1080/ZOZwFBGMxgu9MPJa.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131516150018404352/img/0IaLb3jdemurvzGN.jpg",
+      "card": {
+        "label": "社区作品"
+      }
+    },
+    {
+      "id": "re",
+      "group": "热门宣传片",
+      "tag": "房产",
+      "title": "Zillow · 拿一张户型图带人看房",
+      "tip": "先用平面图标出入口，再沿真实动线带看。解说提到窗户时，画面必须已经转到那扇窗。缺照片处保留平面图。",
+      "url": "https://x.com/venturetwins/status/2131605814012154240",
+      "handle": "@venturetwins",
+      "sec": 80,
+      "views": 204234,
+      "likes": 2265,
+      "at": "12-13",
+      "video": "https://video.twimg.com/amplify_video/2131605771993718784/vid/avc1/540x960/6uqmavrdQiMeJyVl.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131605771993718784/img/gHEnhysn52Gsgl5X.jpg",
+      "industry": "房地产",
+      "raw": "use this Zillow listing - including the photos and the floor plan to make a photorealistic 3D walkthrough of this house.",
+      "kind": "首轮公开指令",
+      "card": {
+        "label": "户型带看",
+        "width": 74
+      }
+    },
+    {
+      "id": "27",
+      "group": "官方延伸",
+      "tag": "官方",
+      "title": "OpenAI Developers · 音视频理解",
+      "tip": "截取一段观众能听出差异的素材，在相应时刻显示时间码和判断，再放真实处理结果。",
+      "url": "https://x.com/OpenAIDevs/status/2131497013447729453",
+      "handle": "@OpenAIDevs",
+      "sec": 151,
+      "views": 164216,
+      "likes": 1896,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131494607926202368/vid/avc1/1920x1080/H2nY4nKvcMeq1ylg.mp4",
+      "poster": "https://pbs.twimg.com/media/HZSZUR3WoAALTJA.jpg",
+      "card": {
+        "label": "音画理解"
+      }
+    },
+    {
+      "id": "20",
+      "group": "热门宣传片",
+      "tag": "发布",
+      "title": "Astra · 19 秒高能自我介绍",
+      "tip": "把三个产品特点各做成一张原创卡片。开始两张并排对照，用第三张覆盖全屏，最后两秒留给品牌和一句承诺。",
+      "url": "https://x.com/rohit3a/status/2131487814206493130",
+      "handle": "@rohit3a",
+      "sec": 19,
+      "views": 163824,
+      "likes": 4095,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131487703510523904/vid/avc1/1080x1080/Qv6Nq06EDXKxhW5H.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131487703510523904/img/PaRDKIz5_lOjjfhF.jpg",
+      "seen": "两张对照卡片切到 Astra 单卡。可以用同一画框收束多条信息。",
+      "card": {
+        "label": "卡牌发布"
+      }
+    },
+    {
+      "id": "37",
+      "group": "热门宣传片",
+      "tag": "游戏",
+      "title": "26 秒游戏预告",
+      "tip": "用有权使用的实机镜头交代地点、任务和一次转折。最后一个动作停在揭晓前，接游戏名和试玩入口。",
+      "url": "https://x.com/RezAIT00/status/2131490871396663501",
+      "handle": "@RezAIT00",
+      "sec": 26,
+      "views": 140834,
+      "likes": 1348,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131490352137646080/vid/avc1/1920x1080/U5Y5mBKZrEgelhHZ.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131490352137646080/img/lGs-sf2kwV26eIiC.jpg",
+      "card": {
+        "label": "游戏预告"
+      }
+    },
+    {
+      "id": "83",
+      "group": "更多参考",
+      "tag": "借鉴",
+      "title": "15 秒图形动效研究",
+      "tip": "在画面中央固定一个视觉锚点，让轮廓、色块和节奏依次改变，最后还原成一枚原创品牌图标。",
+      "url": "https://x.com/notjazii/status/2131490904997515461",
+      "handle": "@notjazii",
+      "sec": 15,
+      "views": 133666,
+      "likes": 840,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131489280434585601/vid/avc1/1920x1080/z84kkECIf13ZH_sQ.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131489280434585601/img/-drQeAE_QWcFWnqt.jpg",
+      "card": {
+        "label": "眼睛动效"
+      }
+    },
+    {
+      "id": "592",
+      "group": "热门宣传片",
+      "tag": "软件",
+      "title": "MergeMate · 用自己的工具做自己的广告",
+      "tip": "以成品开头，退回第一份需求，演示一处具体修改，再回到成品的同一帧。循环播放时让动作衔接。",
+      "url": "https://x.com/mergemate_ai/status/2131530640851964396",
+      "handle": "@mergemate_ai",
+      "sec": 60,
+      "views": 97826,
+      "likes": 5,
+      "at": "12-12 23:57",
+      "video": "https://video.twimg.com/ext_tw_video/2131530580244209664/pu/vid/avc1/1280x720/NfoBNXsVD1j2hLKg.mp4?tag=12",
+      "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2131530580244209664/pu/img/MwtHYnw0ILbUkvh3.jpg",
+      "seen": "同一套深色界面里，素材节点与时间曲线先后出现。",
+      "card": {
+        "label": "工具自荐"
+      }
+    },
+    {
+      "id": "66",
+      "group": "热门宣传片",
+      "tag": "商品",
+      "title": "LOUD · 一罐不存在的柠檬汽水",
+      "tip": "把草图里的圆接到拉环，沿着罐身转一圈，接上商品页同角度的产品照。包装文字始终使用给定原图。",
+      "url": "https://x.com/gregisenberg/status/2131501087408407006",
+      "handle": "@gregisenberg",
+      "sec": 48,
+      "views": 96206,
+      "likes": 778,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131500757589401600/vid/avc1/1080x1350/jWvMrBBkDOw6ZiE_.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131500757589401600/img/FiBRBCSL06f4z3Na.jpg",
+      "industry": "电商",
+      "seen": "约 3 秒手稿、9 秒汽水罐、15 秒换布景、27 秒商品详情、39 秒购物按钮。保留同一罐身是关键。",
+      "card": {
+        "label": "柠檬汽水"
+      }
+    },
+    {
+      "id": "516",
+      "group": "更多参考",
+      "tag": "工艺科普",
+      "title": "第一视角进晶圆厂",
+      "tip": "替【工厂】制作 30 秒采购看厂片，主角是【同一件产品】。0–3 秒拍成品验收动作，3–8 秒倒回零件，8–16 秒用同一方向的运动串联装配，16–22 秒展示一次实际质检，22–27 秒装箱或投用，最后 3 秒提示如何拿样。素材不足可切为有标识的剖面动画，别虚构设备、证书和产能。",
+      "url": "https://x.com/0interestrates/status/2131570192144908325",
+      "handle": "@0interestrates",
+      "sec": 150,
+      "views": 94868,
+      "likes": 1675,
+      "at": "12-12 23:57",
+      "video": "https://video.twimg.com/amplify_video/2131564212166262784/vid/avc1/3840x2160/zPAZG7KY-FVE1XjE.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131564212166262784/img/x_guOdoSBnRw7fS8.jpg",
+      "industry": "制造业",
+      "seen": "约 28 秒选择工序，47 秒晶圆，103 秒叠层校验，141 秒封装。学习视角切换，不据此确认真实工艺。",
+      "card": {
+        "label": "晶圆工厂"
+      }
+    },
+    {
+      "id": "345",
+      "group": "热门宣传片",
+      "tag": "品牌",
+      "title": "Higgsfield · 60 秒品牌概念短片",
+      "tip": "用手电筒照亮一个局部，让观众跟着光寻找线索。结尾让线索出现在照片或包装上，把故事交还给品牌。",
+      "url": "https://x.com/higgsfield_ai/status/2131571521873379346",
+      "handle": "@higgsfield_ai",
+      "sec": 60,
+      "views": 90699,
+      "likes": 1117,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131571352985645056/vid/avc1/1440x1080/avjCsHVy2fsZbtV0.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131571352985645056/img/CA0EJDSqdpk3Z3-V.jpg",
+      "seen": "狭窄的室内空间与一张人物照片形成呼应。",
+      "card": {
+        "label": "品牌概念片"
+      }
+    },
+    {
+      "id": "78",
+      "group": "官方延伸",
+      "tag": "官方",
+      "title": "ChatGPT · 协作体验",
+      "tip": "围绕用户的一次追问组织前后画面。把修改前后的差别停留到静音也能看清。",
+      "url": "https://x.com/ChatGPT/status/2131482222347882591",
+      "handle": "@ChatGPT",
+      "sec": 28,
+      "views": 76081,
+      "likes": 581,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131482020492824576/vid/avc1/1440x1080/Yb1VWbTxztNUEblz.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131482020492824576/img/LCmw60J_XFByaVSi.jpg",
+      "card": {
+        "label": "协作体验"
+      }
+    },
+    {
+      "id": "58",
+      "group": "官方延伸",
+      "tag": "官方",
+      "title": "OpenAI Developers · 持续模式",
+      "tip": "用同一任务的起点、检查点和交付物表现等待过程。时间压缩要明确标出。",
+      "url": "https://x.com/OpenAIDevs/status/2131467829304320247",
+      "handle": "@OpenAIDevs",
+      "sec": 17,
+      "views": 74683,
+      "likes": 698,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131467809473667072/vid/avc1/1920x1080/iHIb-APBUmnszUno.mp4?tag=16",
+      "poster": "https://pbs.twimg.com/media/HZR_MAia4AAVZ_z.jpg",
+      "card": {
+        "label": "持续模式"
+      }
+    },
+    {
+      "id": "874",
+      "group": "热门宣传片",
+      "tag": "软件",
+      "title": "Higgsfield · 30 秒产品发布练习",
+      "tip": "从一组原始素材进入时间线，停在一次前后对比上。先让观众看清差异，再显示功能名。",
+      "url": "https://x.com/baran__robin/status/2131546810984603878",
+      "handle": "@baran__robin",
+      "sec": 30,
+      "views": 63978,
+      "likes": 929,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2131544282443988992/vid/avc1/1920x1080/0Zlkv0Dpma7hx-B_.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131544282443988992/img/xtZHfYhs--CMTDQw.jpg",
+      "industry": "科技软件",
+      "raw": "Create a launch video for @higgsfield_ai. Make no mistakes.",
+      "kind": "公开指令",
+      "seen": "约 2 秒素材墙、9 秒分轨、13 秒前后比较、21 秒功能字、28 秒结果。注意品牌画面要给阅读时间。",
+      "card": {
+        "label": "创意软件"
+      }
+    },
+    {
+      "id": "139",
+      "group": "热门宣传片",
+      "tag": "游戏",
+      "title": "布宜诺斯艾利斯 · 城市场景预告",
+      "tip": "用一个可识别的街角建立地理感。沿同一条街逐渐切近，在相同机位展示场景变化，再接标题。",
+      "url": "https://x.com/maxifirtman/status/2131550554119655506",
+      "handle": "@maxifirtman",
+      "sec": 46,
+      "views": 58856,
+      "likes": 540,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131549559415357441/vid/avc1/3840x2160/KKTVmtrI92aC9FIe.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131549559415357441/img/ZRhtAWevHQeil_aQ.jpg",
+      "card": {
+        "label": "城市预告"
+      }
+    },
+    {
+      "id": "115",
+      "group": "热门宣传片",
+      "tag": "发布",
+      "title": "Astra · 给世界打个招呼",
+      "tip": "先用一句短问候抓住听众，接三个可见的回应，在最后一个场景里自然露出品牌。保留字幕供静音观看。",
+      "url": "https://x.com/gabrielchua/status/2131510090822029437",
+      "handle": "@gabrielchua",
+      "sec": 64,
+      "views": 54928,
+      "likes": 764,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131508087584690176/vid/avc1/1920x1080/xXtDBZNaMOiA_lEt.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131508087584690176/img/lScYyT6puw6QFeeZ.jpg",
+      "card": {
+        "label": "首次问候"
+      }
+    },
+    {
+      "id": "105",
+      "group": "热门宣传片",
+      "tag": "软件",
+      "title": "Voca · 一枚键帽串起整支广告",
+      "tip": "从图标切到同形键帽，按下后出现听写波形和输入结果。键帽只在关键操作时出现，结束时回到图标。",
+      "url": "https://x.com/viticci/status/2131481874816278683",
+      "handle": "@viticci",
+      "sec": 30,
+      "views": 33591,
+      "likes": 374,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131481831010660352/vid/avc1/1920x1080/Dcdfi3c09pYDTcVD.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131481831010660352/img/smnZ3TixdA9T2LAj.jpg",
+      "industry": "科技软件",
+      "seen": "约 2 秒图标变键帽、6 秒输入、13 秒快捷键、21 秒声波、28 秒落版。键帽反复出现，品牌有记忆点。",
+      "card": {
+        "label": "Voca 键盘"
+      }
+    },
+    {
+      "id": "145",
+      "group": "热门宣传片",
+      "tag": "个人",
+      "title": "YMM4 × Astra · 日语自我介绍",
+      "tip": "把一段本人授权的自我介绍拆成三个短句，每句只配一项真实作品。最后用一条具体问题邀请观众交流。",
+      "url": "https://x.com/manju_summoner/status/2131546948188659731",
+      "handle": "@manju_summoner",
+      "sec": 42,
+      "views": 30531,
+      "likes": 424,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131546129418637313/vid/avc1/1920x1080/BS6XdQoxu4EwlIto.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131546129418637313/img/Edizeiokquz1pvbF.jpg",
+      "seen": "夜空标题之后给出剪辑时间线，可以看到实际制作工具。",
+      "card": {
+        "label": "日语名片"
+      }
+    },
+    {
+      "id": "62",
+      "group": "热门宣传片",
+      "tag": "发布",
+      "title": "Astra · 第一人称自述",
+      "tip": "以产品第一人称回答一个普通用户会问的问题。每次说到能力就给一个真实操作，结尾保留完成后的画面。",
+      "url": "https://x.com/gabrielchua/status/2131468189033021740",
+      "handle": "@gabrielchua",
+      "sec": 80,
+      "views": 30170,
+      "likes": 844,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131467928055021569/vid/avc1/1920x1080/pBOHdsYOnwdrLGpQ.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131467928055021569/img/UxPbE4U-Au6Yus1d.jpg",
+      "card": {
+        "label": "模型自述"
+      }
+    },
+    {
+      "id": "257",
+      "group": "热门宣传片",
+      "tag": "软件",
+      "title": "Tuwa · 一分钟介绍一款产品",
+      "tip": "第一镜直接给出用户想拿到的结果。把过程缩成一次输入、一次选择和一次导出，最后邀请观众试同一个任务。",
+      "url": "https://x.com/turingou/status/2131500866461147342",
+      "handle": "@turingou",
+      "sec": 60,
+      "views": 28670,
+      "likes": 132,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131500822760738816/vid/avc1/1920x1080/-UH-g4Xq_2vwRLEg.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131500822760738816/img/CZPFg_E7p4d3iOIU.jpg",
+      "seen": "通话场景与绿色手机界面交替出现。",
+      "card": {
+        "label": "Tuwa发布"
+      }
+    },
+    {
+      "id": "hz",
+      "group": "热门宣传片",
+      "tag": "城市",
+      "title": "杭州 · 30 秒穿过 38 个镜头",
+      "tip": "用船桨划出弧线，切到桥拱、玉环和糕点。让取景地点真实可查，最后回到水边，留两秒给城市名字。",
+      "url": "https://x.com/Elleelledu/status/2131686799483548040",
+      "handle": "@Elleelledu",
+      "sec": 30,
+      "views": 22652,
+      "likes": 165,
+      "at": "12-13 17:15",
+      "video": "https://video.twimg.com/amplify_video/2131680830724657152/vid/avc1/1280x720/WXWIRvMxTZ4RcmWH.mp4",
+      "poster": "https://pbs.twimg.com/media/HZVAa-BbIAAR_yy.jpg",
+      "industry": "城市文旅",
+      "seen": "约 2 秒湖舟、6 秒桥、9 秒水流、13 秒玉器、17 秒竹编、21 秒糕点、24 秒桥、28 秒城市落款。器物弧线接桥拱。",
+      "card": {
+        "label": "杭州 38 镜"
+      }
+    },
+    {
+      "id": "237",
+      "group": "热门宣传片",
+      "tag": "游戏",
+      "title": "三个可玩世界 · 同一支预告",
+      "tip": "让同一位主角用相同动作穿过三个世界。每个世界只展示一个真实玩法，切换时保持主体朝向不变。",
+      "url": "https://x.com/TokenGremlin/status/2131561586829476096",
+      "handle": "@TokenGremlin",
+      "sec": 48,
+      "views": 21167,
+      "likes": 304,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131560740100132864/vid/avc1/3840x2160/DJ0iajd82DnNlFbt.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131560740100132864/img/jLv01YTZQLHo4Bp0.jpg",
+      "seen": "从明亮的户外场景切入夜间街道，色温把场景区分开。",
+      "card": {
+        "label": "三个世界"
+      }
+    },
+    {
+      "id": "328",
+      "group": "热门宣传片",
+      "tag": "软件",
+      "title": "Orca · 在视频上标出修改意见",
+      "tip": "先展示一句含糊的修改意见，再在具体帧上圈出问题，用修改后的画面收尾。保留鼠标和时间码。",
+      "url": "https://x.com/orca_build/status/2131533376985411757",
+      "handle": "@orca_build",
+      "sec": 30,
+      "views": 19883,
+      "likes": 148,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131533349504319488/vid/avc1/1920x1080/aVCS2SdAoozjGF-t.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131533349504319488/img/56hSBjfGNIqnFnJO.jpg",
+      "card": {
+        "label": "视频批注"
+      }
+    },
+    {
+      "id": "350",
+      "group": "热门宣传片",
+      "tag": "工具演示",
+      "title": "Pause · 产品演示与局部改动",
+      "tip": "同屏保留原片与剪辑结果，用光标圈出要改的区域。最后用一次回放证明其他镜头和声音没动。",
+      "url": "https://x.com/pausevfx/status/2131488522364420289",
+      "handle": "@pausevfx",
+      "sec": 71,
+      "views": 18941,
+      "likes": 61,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131488158797934592/vid/avc1/1920x1080/cCoea30By3HgMXc7.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131488158797934592/img/cUqKTChjzipxyvqv.jpg",
+      "seen": "编辑时间线与产品操作页面同框，能看清改动发生的位置。 该帖推广带有 Astra 能力的剪辑产品，整片制作方式未披露。",
+      "card": {
+        "label": "局部剪辑"
+      }
+    },
+    {
+      "id": "134",
+      "group": "热门宣传片",
+      "tag": "品牌",
+      "title": "Claude 发布片 · HyperFrames 重制练习",
+      "tip": "使用自己的品牌色和原创图形。让上一句的标点变成下一幕的运动起点，避免沿用原片图形和文案。",
+      "url": "https://x.com/Miguel07Code/status/2131476115395063990",
+      "handle": "@Miguel07Code",
+      "sec": 60,
+      "views": 18630,
+      "likes": 394,
+      "at": "12-12 23:55",
+      "video": "https://video.twimg.com/amplify_video/2131475003971624960/vid/avc1/1920x1080/iEjSCDHcsXOOUcsT.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131475003971624960/img/f0vj78t-35IX4nSV.jpg",
+      "seen": "画面是重制演示，涉及其他品牌的界面和标志。只参考信息层级。",
+      "card": {
+        "label": "发布片重制"
+      }
+    },
+    {
+      "id": "417",
+      "group": "热门宣传片",
+      "tag": "个人",
+      "title": "一张书桌上的个人履历",
+      "tip": "固定相机，按年份替换桌上的一件真实物品或作品。最后停在今天的桌面上，留出访问作品集的入口。",
+      "url": "https://x.com/fkadev/status/2131529917980377485",
+      "handle": "@fkadev",
+      "sec": 139,
+      "views": 14350,
+      "likes": 124,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131529461313028096/vid/avc1/1920x1080/43ymHTOjWIZQUyg_.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131529461313028096/img/pTDiYq-Sz1X5Eyxg.jpg",
+      "card": {
+        "label": "书桌履历"
+      }
+    },
+    {
+      "id": "249",
+      "group": "热门宣传片",
+      "tag": "发布",
+      "title": "Astra · 自述与旁白实验",
+      "tip": "把自述压成三句话，先排声音再安排画面。停顿处保留环境声，关掉声音时用字幕完整表达同一个意思。",
+      "url": "https://x.com/alexgetmancom/status/2131500103261384898",
+      "handle": "@alexgetmancom",
+      "sec": 39,
+      "views": 13149,
+      "likes": 201,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131499158506725376/vid/avc1/1080x1920/LwPhUhBkU-f87rQq.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131499158506725376/img/-GJ-FxihCpjRXEDQ.jpg",
+      "card": {
+        "label": "自述",
+        "width": 74
+      }
+    },
+    {
+      "id": "370",
+      "group": "热门宣传片",
+      "tag": "软件",
+      "title": "Multica · 这次修复能合并吗",
+      "tip": "先问一句团队每天都会遇到的问题，再把真实任务从提出、处理追到验收。用状态变化回答开头的问题。",
+      "url": "https://x.com/jiayuan_jy/status/2131481826615296081",
+      "handle": "@jiayuan_jy",
+      "sec": 120,
+      "views": 11433,
+      "likes": 63,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131481616140865536/vid/avc1/1920x1080/wqQEodJdOeclymAY.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131481616140865536/img/nrzsiUisNGrpumN1.jpg",
+      "industry": "科技软件",
+      "raw": "帮我做一个 Multica 的宣传视频。",
+      "kind": "公开指令",
+      "seen": "约 8 秒问题、23 秒任务板、53 秒追问、83 秒测试、113 秒团队收束。长片需要一个贯穿问题。",
+      "card": {
+        "label": "代码合并"
+      }
+    },
+    {
+      "id": "381",
+      "group": "热门宣传片",
+      "tag": "商品",
+      "title": "冰美式 · 最后一刻才露出整杯",
+      "tip": "用冰块碰杯开场，咖啡液沿冰面往下走，等液面停稳才露整杯和店名。只用一次拉远，保留碰杯声。",
+      "url": "https://x.com/shenfanlaogou/status/2131550071242281022",
+      "handle": "@shenfanlaogou",
+      "sec": 15,
+      "views": 10720,
+      "likes": 92,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131549926006091776/vid/avc1/1080x1920/1O7-m2hNxAtCCgPZ.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131549926006091776/img/p3nd6-vaGaogLvZs.jpg",
+      "industry": "餐饮",
+      "raw": "请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》",
+      "kind": "公开指令",
+      "seen": "1.8 秒冰块、3.6 秒注入、7.3 秒气泡、9.1 秒俯拍、12.7 秒整杯和品名。可以直接拆成五段。",
+      "card": {
+        "label": "冰美式",
+        "width": 74
+      }
+    },
+    {
+      "id": "428",
+      "group": "热门宣传片",
+      "tag": "软件",
+      "title": "Joka · 一段文字变成海报",
+      "tip": "让输入框的一行字移动到海报标题的位置。用同一段文案展示两种排版，再停在真实导出结果。",
+      "url": "https://x.com/vista8/status/2131543626572501395",
+      "handle": "@vista8",
+      "sec": 20,
+      "views": 10522,
+      "likes": 49,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131543343398264832/vid/avc1/1920x1080/ALiPBSvzyIVh37zr.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131543343398264832/img/kaBzmhnSL3NP4QOp.jpg",
+      "seen": "白色输入页和紫色排版界面交替。",
+      "card": {
+        "label": "Joka海报"
+      }
+    },
+    {
+      "id": "1059",
+      "group": "更多参考",
+      "tag": "汽车",
+      "title": "RoboHome｜概念房车选配",
+      "tip": "给【车型】设计一条 12 秒展示。若有连续可见的车身模型，从前灯沿车身至轮毂，镜头保持等距，过车尾再回前侧，地面速度和车轮转向一致。8–10 秒以轮廓匹配切入内饰，10–12 秒品牌落版。只有照片就按现有角度排景，缺内饰则停在外观细节。不要补画未知配置或性能数字。",
+      "url": "https://x.com/DustinRing/status/2131547953684939127",
+      "handle": "@DustinRing",
+      "sec": 15,
+      "views": 9001,
+      "likes": 2,
+      "at": "12-12 23:59",
+      "video": "https://video.twimg.com/amplify_video/2131547815671386112/vid/avc1/1080x1350/3DZquQyGzGSHzyqb.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131547815671386112/img/A5aNTPSoUANO4EKt.jpg",
+      "industry": "汽车",
+      "seen": "约 3 秒窗景、5 秒布局、7 秒车漆、13 秒车辆全景、14 秒品牌。可用于可选配置展示。",
+      "card": {
+        "label": "房车选配"
+      }
+    },
+    {
+      "id": "416",
+      "group": "更多参考",
+      "tag": "汽车",
+      "title": "像素跑车驶出隧道",
+      "tip": "给【车型】设计一条 12 秒展示。若有连续可见的车身模型，从前灯沿车身至轮毂，镜头保持等距，过车尾再回前侧，地面速度和车轮转向一致。8–10 秒以轮廓匹配切入内饰，10–12 秒品牌落版。只有照片就按现有角度排景，缺内饰则停在外观细节。不要补画未知配置或性能数字。",
+      "url": "https://x.com/dwhitedesign/status/2131530777359700018",
+      "handle": "@dwhitedesign",
+      "sec": 17,
+      "views": 8980,
+      "likes": 245,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131530638335295488/vid/avc1/1920x1080/11wgKwyiU51QbgQh.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131530638335295488/img/RTsHmj_Kk6rrZ8Mz.jpg",
+      "industry": "汽车",
+      "seen": "约 5 秒隧道、7 秒夕阳揭晓、11 秒过弯、15 秒沿海行驶。背景揭幕比频繁剪切更有效。",
+      "card": {
+        "label": "像素公路"
+      }
+    },
+    {
+      "id": "353",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "长访谈剪成 44 秒预告",
+      "tip": "从一段完整提问切到两个有上下文的回答。保留关键限定词，结尾给出正片入口。",
+      "url": "https://x.com/maxifirtman/status/2131534311429964147",
+      "handle": "@maxifirtman",
+      "sec": 44,
+      "views": 8284,
+      "likes": 83,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131534119020486656/vid/avc1/1080x1920/to-Bnuc9sSE_YzuG.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131534119020486656/img/MbDlJDFiZeAls7Dg.jpg",
+      "card": {
+        "label": "访谈",
+        "width": 74,
+        "note": ""
+      }
+    },
+    {
+      "id": "bnb",
+      "group": "更多参考",
+      "tag": "酒店民宿",
+      "title": "Tahoe 民宿｜房源照片增加室内探索",
+      "tip": "为【房型】做 20 秒竖屏手机预览。0–4 秒拍开门能看见的全景，4–9 秒沿着实际通道到床边，9–14 秒推窗展示这一房间的真实朝向，14–17 秒拍一个旅客在意的使用细节，最后给房型名和预订入口。若只有照片，做可点的看房顺序或独立画面切换，未拍到的视角不生成假景观。",
+      "url": "https://x.com/zuhayeer/status/2131969782937448635",
+      "handle": "@zuhayeer",
+      "sec": 0,
+      "views": 5394,
+      "likes": 39,
+      "at": "12-13",
+      "video": "https://video.twimg.com/amplify_video/2131969749328478208/vid/avc1/1080x1080/ssSF_nsBZ3aMlMjp.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131969749328478208/img/7Eg_Hc1KVnHVE3hp.jpg",
+      "industry": "酒店民宿",
+      "card": {
+        "label": "民宿漫游",
+        "note": "0:30"
+      }
+    },
+    {
+      "id": "473",
+      "group": "更多参考",
+      "tag": "电商",
+      "title": "一双橙色跑鞋，三套配色",
+      "tip": "为【商品】做 15 秒 9:16 上新片。0–2 秒先把最有辨识度的包装细节放大，2–5 秒拉出整件商品。5–10 秒固定物体大小和商标方向，只换两个有依据的使用场景或真实配色。10–13 秒让同一件商品对齐到详情页主图，最后 2 秒给一个购买动作。优先锁定商品图层，背景与价格分层可改。不添加虚假折扣。",
+      "url": "https://x.com/CreatedByJannn/status/2131536828914352253",
+      "handle": "@CreatedByJannn",
+      "sec": 26,
+      "views": 4650,
+      "likes": 66,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131536653109903360/vid/avc1/1920x1080/v8otPyjdjFgmE_VD.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131536653109903360/img/KOTLcsfrqagB0ujt.jpg",
+      "industry": "电商",
+      "seen": "约 2 秒主鞋，11 秒素材进入工作流，15 秒旋转，21 秒变体并排。适合参考一物多色的镜头。",
+      "card": {
+        "label": "跑鞋配色"
+      }
+    },
+    {
+      "id": "293",
+      "group": "更多参考",
+      "tag": "教育培训",
+      "title": "Programe.ai｜课程地图变登山路线",
+      "tip": "为【课程】做 20 秒预告。先展示一个学习后会解决的小问题，给观众 2 秒自己尝试。再演示一步方法，替换一个变量请观众再试一次，展示答案与反馈。末尾用原课程页给出下一课或试听入口。课程多时只挑一节来演示，其他模块做小地图，不承诺成绩和就业。",
+      "url": "https://x.com/quintanilha/status/2131524827253293117",
+      "handle": "@quintanilha",
+      "sec": 30,
+      "views": 3591,
+      "likes": 123,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131524561954799616/vid/avc1/1920x1080/FMOufsdvZ1AfzzPk.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131524561954799616/img/kprbpk3QxcgfDayT.jpg",
+      "industry": "教育培训",
+      "seen": "约 2 秒问题、6 秒山峰、9–17 秒课程模块和示意、21 秒旗帜、28 秒报名页。课程章节跟随山路推进。",
+      "card": {
+        "label": "课程地图"
+      }
+    },
+    {
+      "id": "882",
+      "group": "更多参考",
+      "tag": "科技软件",
+      "title": "to3dmodel｜一张图变成立体模型",
+      "tip": "为【产品】给【用户】做 25 秒操作宣传。前 3 秒给最终结果，3–6 秒回到同一份输入，6–16 秒只演示两次关键操作，镜头跟随点击后变化的区域，16–21 秒同屏对照输入和输出，最后 4 秒给可用入口。录屏优先，概念界面标原型。若需同类研究，先总结两个叙事差异，再用自己的界面重做。",
+      "url": "https://x.com/yanhua1010/status/2131563531543957899",
+      "handle": "@yanhua1010",
+      "sec": 30,
+      "views": 2936,
+      "likes": 4,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2131561697714520064/vid/avc1/1920x1080/zR6EZ2C2TwRiRy3P.mp4",
+      "poster": "https://pbs.twimg.com/media/HZTUEf3acAAeQn4.jpg",
+      "industry": "科技软件",
+      "raw": "给我的产品做一个 Launch Video",
+      "kind": "首轮公开指令",
+      "seen": "约 2 秒成品、6 秒上传、13 秒白模、17 秒导出、21 秒上色、28 秒网址。一个主角走完整流程。",
+      "card": {
+        "label": "图片转3D"
+      }
+    },
+    {
+      "id": "477",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "Bold.org · 版本更新片",
+      "tip": "把一次版本更新做成三站旅程。每一站只停一个功能，下一版只替换站名、功能录屏与日期。",
+      "url": "https://x.com/quintanilha/status/2131476791265026177",
+      "handle": "@quintanilha",
+      "sec": 20,
+      "views": 2370,
+      "likes": 35,
+      "at": "12-12 23:56",
+      "video": "https://video.twimg.com/amplify_video/2131476066501869568/vid/avc1/1920x1080/g_NQwXEJF5jhgLsj.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131476066501869568/img/8FJtkUUoUxgsO78g.jpg",
+      "card": {
+        "label": "版本更新"
+      }
+    },
+    {
+      "id": "889",
+      "group": "更多参考",
+      "tag": "教育培训",
+      "title": "把点咖啡变成一堂西语课",
+      "tip": "为【课程】做 20 秒预告。先展示一个学习后会解决的小问题，给观众 2 秒自己尝试。再演示一步方法，替换一个变量请观众再试一次，展示答案与反馈。末尾用原课程页给出下一课或试听入口。课程多时只挑一节来演示，其他模块做小地图，不承诺成绩和就业。",
+      "url": "https://x.com/LDT0545/status/2131484469102272756",
+      "handle": "@LDT0545",
+      "sec": 15,
+      "views": 1838,
+      "likes": 7,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2131483050072571904/vid/avc1/1920x1080/9u62mg4NBH6YK495.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131483050072571904/img/rFgjEGEWirWLh1-l.jpg",
+      "industry": "教育培训",
+      "seen": "约 1 秒场景、3 秒提问、5 秒拼词、10 秒数量变化、12 秒反馈、14 秒品牌。观众先完成一题。",
+      "card": {
+        "label": "咖啡西语课"
+      }
+    },
+    {
+      "id": "906",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "Astra · 日语版模型自述",
+      "tip": "以一个日常道具开场，让每件作品从道具上自然出现。口播说完之前不要提前换到下一件。",
+      "url": "https://x.com/akira_papa_IT/status/2131508518771642739",
+      "handle": "@akira_papa_IT",
+      "sec": 30,
+      "views": 1583,
+      "likes": 5,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2131508419190480896/vid/avc1/1920x1080/hw7Rzufld102favd.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131508419190480896/img/VmAZAQf9d7U9o9e1.jpg",
+      "card": {
+        "label": "日语自述"
+      }
+    },
+    {
+      "id": "tom",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "Tomotion · 配音工具广告",
+      "tip": "从同一句台词的两种读法开始，演示如何切换声音，再把配音放回真实画面。",
+      "url": "https://x.com/ai_ninjago/status/2131575827980783875",
+      "handle": "@ai_ninjago",
+      "sec": 21,
+      "views": 1575,
+      "likes": 10,
+      "at": "12-13",
+      "video": "https://video.twimg.com/amplify_video/2131575512929837056/vid/avc1/1920x1080/r7w6PI2wAfjUUbeS.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131575512929837056/img/yP0Zi_uYHhNANuEk.jpg",
+      "card": {
+        "label": "配音广告"
+      }
+    },
+    {
+      "id": "1096",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "本地模型 · 硬件插件介绍",
+      "tip": "先给出用户最关心的兼容性问题，再用一台真实设备演示检查步骤，最后显示本次结果与适用条件。",
+      "url": "https://x.com/ai_xiaomu/status/2131567608290034102",
+      "handle": "@ai_xiaomu",
+      "sec": 46,
+      "views": 1469,
+      "likes": 2,
+      "at": "12-12 23:59",
+      "video": "https://video.twimg.com/amplify_video/2131567330929070080/vid/avc1/1920x1080/oE7S6xP2uCd71m-4.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131567330929070080/img/TmEWmDm6RgJSe1z6.jpg",
+      "card": {
+        "label": "硬件插件"
+      }
+    },
+    {
+      "id": "1090",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "独立开发者 · 新品上线",
+      "tip": "以一个没做完的任务开场，呈现一个用户动作如何改变结果。只用一个按钮做收尾。",
+      "url": "https://x.com/notzrout/status/2131501522508988429",
+      "handle": "@notzrout",
+      "sec": 34,
+      "views": 1132,
+      "likes": 6,
+      "at": "12-12 23:59",
+      "video": "https://video.twimg.com/amplify_video/2131500807115972608/vid/avc1/1280x720/5uuXUd_ikb-0VxFH.mp4?tag=14",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131500807115972608/img/Bh-SkxuHeXwKL3_6.jpg",
+      "card": {
+        "label": "独立新品"
+      }
+    },
+    {
+      "id": "836",
+      "group": "更多参考",
+      "tag": "个人 IP",
+      "title": "Mike Russell｜长节目剪成个人频道预告",
+      "tip": "把【我的长视频或作品集】剪成 30 秒自我介绍。先列出三句可独立成立的原话和时间码，选一句做开场。每说到一个能力就切到我做过的作品。中段用一次失败与修正展现个人判断，没证据则省略。结尾回到本人并显示一个联系渠道。保留原意与人声，不编造采访、客户背书或履历。",
+      "url": "https://x.com/imikerussell/status/2131527403457421457",
+      "handle": "@imikerussell",
+      "sec": 30,
+      "views": 852,
+      "likes": 7,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/ext_tw_video/2131527198708297728/pu/vid/avc1/1280x720/Uro2_FNJdPH1hQXw.mp4?tag=12",
+      "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2131527198708297728/pu/img/9XhM5w56MqGAMNkd.jpg",
+      "industry": "个人 IP",
+      "seen": "约 2 秒本人画面、6 秒素材、9 秒重点句、17 秒人物、24 秒操作结果、28 秒标题。把本人原话与作品交替。",
+      "card": {
+        "label": "频道预告"
+      }
+    },
+    {
+      "id": "682",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "Astra · 24 秒电影感预告",
+      "tip": "保持同一件物体的轮廓，让逆光逐步揭晓材质。只在最后展示名称和一句承诺。",
+      "url": "https://x.com/lepadphone/status/2131501244489564427",
+      "handle": "@lepadphone",
+      "sec": 24,
+      "views": 732,
+      "likes": 12,
+      "at": "12-12 23:57",
+      "video": "https://video.twimg.com/amplify_video/2131500340944224256/vid/avc1/2560x1080/bW29ppzwJO7mp6G0.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131500340944224256/img/p139CF6AAG7riNpk.jpg",
+      "card": {
+        "label": "光环预告"
+      }
+    },
+    {
+      "id": "964",
+      "group": "更多参考",
+      "tag": "科技软件",
+      "title": "GameCutPro｜同一段游戏，从导入到导出",
+      "tip": "为【产品】给【用户】做 25 秒操作宣传。前 3 秒给最终结果，3–6 秒回到同一份输入，6–16 秒只演示两次关键操作，镜头跟随点击后变化的区域，16–21 秒同屏对照输入和输出，最后 4 秒给可用入口。录屏优先，概念界面标原型。若需同类研究，先总结两个叙事差异，再用自己的界面重做。",
+      "url": "https://x.com/emptiset/status/2131491096069087309",
+      "handle": "@emptiset",
+      "sec": 30,
+      "views": 706,
+      "likes": 3,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2131490232365367296/vid/avc1/1920x1080/JMafprjHa8s8kx95.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131490232365367296/img/ZIPRROoznpx-VPjW.jpg",
+      "industry": "科技软件",
+      "raw": "帮我做一个 GameCutPro 宣传视频",
+      "kind": "公开指令",
+      "seen": "约 2 秒成片、6 秒时间线、9 秒定位、13 秒入出点、17 秒音轨、21 秒导出、28 秒品牌。适合讲复杂工具。",
+      "card": {
+        "label": "游戏剪辑"
+      }
+    },
+    {
+      "id": "783",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "新书 · 作者给读者的预告",
+      "tip": "从目标读者的一句疑问开场，露出一个具体章节和一个可实践的方法，最后停在获授权的封面上。",
+      "url": "https://x.com/shields_pikes/status/2131538199503880576",
+      "handle": "@shields_pikes",
+      "sec": 28,
+      "views": 660,
+      "likes": 10,
+      "at": "12-12 23:57",
+      "video": "https://video.twimg.com/amplify_video/2131538177127276544/vid/avc1/1080x1350/Gd9HFlRfJfYNSgtt.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131538177127276544/img/9k_MkkLMo26A6Rdq.jpg",
+      "card": {
+        "label": "新书预告"
+      }
+    },
+    {
+      "id": "877",
+      "group": "更多参考",
+      "tag": "企业",
+      "title": "Leverage｜风场里的企业决策",
+      "tip": "给【公司】做一条给【目标客户】看的 30 秒横片。0–5 秒只拍一个客户必须做的决定，例如今晚风场要不要安排检修。5–12 秒从现场同一物件切到对应图纸或真实工作界面。12–23 秒演示一次操作或交接，23–27 秒回到开头，用结果回答问题。最后 3 秒只留品牌和一个联系入口。无实绩材料就展示流程，不写增长数字。",
+      "url": "https://x.com/eimen0/status/2131510661020885181",
+      "handle": "@eimen0",
+      "sec": 61,
+      "views": 625,
+      "likes": 7,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2131509786546221056/vid/avc1/1920x1080/giEYA2G3BL-mzvlf.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131509786546221056/img/390_gw7VbhTRD5Xd.jpg",
+      "industry": "企业",
+      "seen": "约 4 秒海上风场，19 秒切到数据，42 秒检修情景，57 秒品牌落版。实景里的问题在界面中得到回应。",
+      "card": {
+        "label": "风电决策"
+      }
+    },
+    {
+      "id": "913",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "Astra · 绯红绽放",
+      "tip": "把产品特征设计成可展开的机械结构。每次展开都露出新信息，最后回到紧凑的标志轮廓。",
+      "url": "https://x.com/themianoo/status/2131557047649095794",
+      "handle": "@themianoo",
+      "sec": 18,
+      "views": 603,
+      "likes": 3,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2131556955399598080/vid/avc1/1080x1080/w6JKDe7RtuX-zVHo.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131556955399598080/img/iMcyWBOFkE8UM333.jpg",
+      "card": {
+        "label": "绯红绽放"
+      }
+    },
+    {
+      "id": "869",
+      "group": "更多参考",
+      "tag": "汽车",
+      "title": "两车穿隧道",
+      "tip": "给【车型】设计一条 12 秒展示。若有连续可见的车身模型，从前灯沿车身至轮毂，镜头保持等距，过车尾再回前侧，地面速度和车轮转向一致。8–10 秒以轮廓匹配切入内饰，10–12 秒品牌落版。只有照片就按现有角度排景，缺内饰则停在外观细节。不要补画未知配置或性能数字。",
+      "url": "https://x.com/startvoyager/status/2131524786899796111",
+      "handle": "@startvoyager",
+      "sec": 15,
+      "views": 598,
+      "likes": 9,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2131524060983222273/vid/avc1/1920x816/5Pwi-_JPXd3AaeAO.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131524060983222273/img/jZTAcsubNVa1jA3o.jpg",
+      "industry": "汽车",
+      "seen": "约 1 秒尾部、3 秒轮毂、5 秒两车同框、12 秒俯视。变化快，车辆辨识要稳定。",
+      "card": {
+        "label": "隧道追车"
+      }
+    },
+    {
+      "id": "942",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "Hard Refresh · 虚构饮料口播广告",
+      "tip": "只用有授权的演示人像。先交代饮用场景，再给包装和打开动作，虚构广告明确标注为概念演示。",
+      "url": "https://x.com/michaelaubry/status/2131521061498044625",
+      "handle": "@michaelaubry",
+      "sec": 23,
+      "views": 579,
+      "likes": 3,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2131520869973524480/vid/avc1/1080x1920/NabxyOvbPfiLbWY-.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131520869973524480/img/p6wigi8E7y6aRpbM.jpg",
+      "card": {
+        "label": "饮料口播",
+        "width": 74
+      }
+    },
+    {
+      "id": "1098",
+      "group": "更多参考",
+      "tag": "个人 IP",
+      "title": "个人账号的 16 秒视觉名片",
+      "tip": "把【我的长视频或作品集】剪成 30 秒自我介绍。先列出三句可独立成立的原话和时间码，选一句做开场。每说到一个能力就切到我做过的作品。中段用一次失败与修正展现个人判断，没证据则省略。结尾回到本人并显示一个联系渠道。保留原意与人声，不编造采访、客户背书或履历。",
+      "url": "https://x.com/kano955/status/2131542431925694951",
+      "handle": "@kano955",
+      "sec": 16,
+      "views": 527,
+      "likes": 2,
+      "at": "12-12 23:59",
+      "video": "https://video.twimg.com/amplify_video/2131542286685356032/vid/avc1/2160x3840/wUwhKQb8goZfBn3D.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131542286685356032/img/o02Mra4UdSLACyAV.jpg",
+      "industry": "个人 IP",
+      "seen": "约 1 秒光环、5 秒图标、9 秒蓝色闪电、13 秒域名和账号。片尾识别清晰，但缺少本人作品证据。",
+      "card": {
+        "label": "名片",
+        "width": 74,
+        "note": ""
+      }
+    },
+    {
+      "id": "854",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "Diceweaver · 游戏推广",
+      "tip": "先让观众看到一条游戏规则，再用一回合展示选择如何改变结果，最后给试玩入口。",
+      "url": "https://x.com/Pumpnasterr/status/2131558360340132104",
+      "handle": "@Pumpnasterr",
+      "sec": 43,
+      "views": 483,
+      "likes": 7,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2131555218424741888/vid/avc1/1920x1080/tUsJkOXAqvSSsLCQ.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131555218424741888/img/YyVGUj9DIBIbA_MT.jpg",
+      "card": {
+        "label": "游戏推广"
+      }
+    },
+    {
+      "id": "892",
+      "group": "更多参考",
+      "tag": "汽车",
+      "title": "红色跑车｜10 秒连续环绕",
+      "tip": "给【车型】设计一条 12 秒展示。若有连续可见的车身模型，从前灯沿车身至轮毂，镜头保持等距，过车尾再回前侧，地面速度和车轮转向一致。8–10 秒以轮廓匹配切入内饰，10–12 秒品牌落版。只有照片就按现有角度排景，缺内饰则停在外观细节。不要补画未知配置或性能数字。",
+      "url": "https://x.com/GuntherWrite/status/2131526622432096632",
+      "handle": "@GuntherWrite",
+      "sec": 10,
+      "views": 403,
+      "likes": 5,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2131525417194397696/vid/avc1/1920x1080/refkEhj-VGCVYhJK.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131525417194397696/img/Qa4MU5kXD5ver-EJ.jpg",
+      "industry": "汽车",
+      "raw": "Create a video of a modern car driving down a highway with the camera orbiting around it. Make it as realistic as possible",
+      "kind": "公开指令",
+      "seen": "0.6 秒前侧、3 秒后侧、4.4 秒正后、8 秒前侧、9.4 秒车头。车身方向和道路运动一致。",
+      "card": {
+        "label": "跑车环绕"
+      }
+    },
+    {
+      "id": "1009",
+      "group": "更多参考",
+      "tag": "制造业",
+      "title": "Nightshift｜立体车厂剖面",
+      "tip": "替【工厂】制作 30 秒采购看厂片，主角是【同一件产品】。0–3 秒拍成品验收动作，3–8 秒倒回零件，8–16 秒用同一方向的运动串联装配，16–22 秒展示一次实际质检，22–27 秒装箱或投用，最后 3 秒提示如何拿样。素材不足可切为有标识的剖面动画，别虚构设备、证书和产能。",
+      "url": "https://x.com/sjparthi93/status/2130992280911872391",
+      "handle": "@sjparthi93",
+      "sec": 84,
+      "views": 372,
+      "likes": 3,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2130992004859568128/vid/avc1/3420x1874/Q-EkoSQgNmHrO7YF.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2130992004859568128/img/m-m9aD88WlEb1H4a.jpg",
+      "industry": "制造业",
+      "raw": "Build a cinematic, photorealistic 3D diorama of an automated car factory at night",
+      "kind": "原句节选",
+      "seen": "约 5 秒厂区鸟瞰、26 秒机械臂、47 秒灯光检查、79 秒拉回全厂。适合看整体和工位如何衔接。",
+      "card": {
+        "label": "车厂剖面"
+      }
+    },
+    {
+      "id": "1103",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "比特币 · 概念发布练习",
+      "tip": "从一枚符号拉远到网络结构，用颜色区分信息流向。聚焦视觉解释，避免收益承诺。",
+      "url": "https://x.com/thebillyboone/status/2131484444108451891",
+      "handle": "@thebillyboone",
+      "sec": 60,
+      "views": 326,
+      "likes": 2,
+      "at": "12-12 23:59",
+      "video": "https://video.twimg.com/amplify_video/2131484270674006016/vid/avc1/960x540/w_R6J9bLQsYVc9yo.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131484270674006016/img/RB-Av83x1V65qiXb.jpg",
+      "card": {
+        "label": "比特币概念"
+      }
+    },
+    {
+      "id": "858",
+      "group": "更多参考",
+      "tag": "企业",
+      "title": "一座城市，三位同名客户",
+      "tip": "给【公司】做一条给【目标客户】看的 30 秒横片。0–5 秒只拍一个客户必须做的决定，例如今晚风场要不要安排检修。5–12 秒从现场同一物件切到对应图纸或真实工作界面。12–23 秒演示一次操作或交接，23–27 秒回到开头，用结果回答问题。最后 3 秒只留品牌和一个联系入口。无实绩材料就展示流程，不写增长数字。",
+      "url": "https://x.com/MinasyanManuk/status/2131545105391899037",
+      "handle": "@MinasyanManuk",
+      "sec": 68,
+      "views": 300,
+      "likes": 6,
+      "at": "12-12 23:58",
+      "video": "https://video.twimg.com/amplify_video/2131544892421672960/vid/avc1/1920x1080/yGgT5LtwRXWrcjXl.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131544892421672960/img/Q_Ls79_Wn2_yCu1u.jpg",
+      "industry": "企业",
+      "seen": "约 4 秒三人分屏，21 秒第三项请求，38 秒生成任务，64 秒逐项收尾。适合讲多人协作。",
+      "card": {
+        "label": "同名客户"
+      }
+    },
+    {
+      "id": "1038",
+      "group": "更多参考",
+      "tag": "企业",
+      "title": "Glowbom｜把一首歌分享给家人",
+      "tip": "给【公司】做一条给【目标客户】看的 30 秒横片。0–5 秒只拍一个客户必须做的决定，例如今晚风场要不要安排检修。5–12 秒从现场同一物件切到对应图纸或真实工作界面。12–23 秒演示一次操作或交接，23–27 秒回到开头，用结果回答问题。最后 3 秒只留品牌和一个联系入口。无实绩材料就展示流程，不写增长数字。",
+      "url": "https://x.com/jacobilin/status/2131554532727337047",
+      "handle": "@jacobilin",
+      "sec": 30,
+      "views": 255,
+      "likes": 3,
+      "at": "12-12 23:59",
+      "video": "https://video.twimg.com/amplify_video/2131553199769219073/vid/avc1/1920x1080/5QBhpuFqqWrXa0H0.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131553199769219073/img/BtqO0DIG6B6DQG69.jpg",
+      "industry": "企业",
+      "seen": "约 2 秒提出分享请求，13 秒展示手机页面，21 秒转发给家人，28 秒网址收尾。用关系推动场景。",
+      "card": {
+        "label": "音乐分享"
+      }
+    },
+    {
+      "id": "lamp",
+      "group": "更多参考",
+      "tag": "制造业",
+      "title": "东莞灯具出口厂｜从零件到亮灯",
+      "tip": "替【工厂】制作 30 秒采购看厂片，主角是【同一件产品】。0–3 秒拍成品验收动作，3–8 秒倒回零件，8–16 秒用同一方向的运动串联装配，16–22 秒展示一次实际质检，22–27 秒装箱或投用，最后 3 秒提示如何拿样。素材不足可切为有标识的剖面动画，别虚构设备、证书和产能。",
+      "url": "https://x.com/LynnLaw199/status/2131781025806311865",
+      "handle": "@LynnLaw199",
+      "sec": 30,
+      "video": "https://video.twimg.com/amplify_video/2131780642291757056/vid/avc1/1920x1080/o9Ex96WJ6pnn-GH8.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131780642291757056/img/M90nXya1yG-a6pxG.jpg",
+      "industry": "制造业",
+      "raw": "它看起来还是像个电子游戏。室内很假，室外和周围的环境也很假。",
+      "kind": "修订节选",
+      "seen": "约 2 秒厂门、9 秒灯芯与外壳、17 秒点灯、21 秒检测、24 秒装箱、28 秒使用场景。链条完整，适合采购看。",
+      "metric": "同帖两支影片 · 不分摊浏览量",
+      "card": {
+        "label": "灯具工厂",
+        "note": "同帖①"
+      }
+    },
+    {
+      "id": "expo",
+      "group": "更多参考",
+      "tag": "展会活动",
+      "title": "深圳机器人展台｜从展馆入口到机械臂",
+      "tip": "为【展会】做 30 秒 16:9 循环片。0–5 秒从展馆入口定位展台，5–10 秒给可辨认的门楣与编号，10–20 秒完整演示一次到场可体验的动作，20–24 秒回到展台全景，最后 6 秒保留日期、地址和展位号。最后一镜的方向接回首镜。未举办的场景标为概念预演，不捏造观众与现场人气。",
+      "url": "https://x.com/LynnLaw199/status/2131781025806311865",
+      "handle": "@LynnLaw199",
+      "sec": 30,
+      "video": "https://video.twimg.com/amplify_video/2131780796600193024/vid/avc1/1920x1080/vGQuBhN_LsZZC8Zl.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131780796600193024/img/jlikslJ3dYr2kN3o.jpg",
+      "industry": "展会活动",
+      "seen": "约 2 秒展馆入口、6 秒整个展台、9 秒展位号、13 秒机械臂、17–21 秒夹取与放置、24 秒移动机器人、28 秒门楣。",
+      "metric": "同帖两支影片 · 不分摊浏览量",
+      "card": {
+        "label": "展台设计",
+        "note": "同帖②"
+      }
+    },
+    {
+      "id": "sound",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "Astra · 让声音与动作相遇",
+      "tip": "选择一个清晰的节拍，把每次形状变化对齐到一个重音，最后让声音比画面晚半秒结束。",
+      "url": "https://x.com/goaimode/status/2131492420529344736",
+      "handle": "@goaimode",
+      "sec": 60,
+      "views": 108,
+      "likes": 3,
+      "at": "12-13",
+      "video": "https://video.twimg.com/amplify_video/2131492120225570817/vid/avc1/1920x1080/kXUaIMktt11wMoAw.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131492120225570817/img/L6dGGJH4aawRYc_i.jpg",
+      "card": {
+        "label": "声画同步"
+      }
+    },
+    {
+      "id": "bmw",
+      "group": "更多参考",
+      "tag": "汽车",
+      "title": "宝马 M4｜模型和宣传片一起交付",
+      "tip": "给【车型】设计一条 12 秒展示。若有连续可见的车身模型，从前灯沿车身至轮毂，镜头保持等距，过车尾再回前侧，地面速度和车轮转向一致。8–10 秒以轮廓匹配切入内饰，10–12 秒品牌落版。只有照片就按现有角度排景，缺内饰则停在外观细节。不要补画未知配置或性能数字。",
+      "url": "https://x.com/xueyu1125/status/2131707615122169903",
+      "handle": "@xueyu1125",
+      "sec": 31,
+      "at": "",
+      "industry": "汽车",
+      "raw": "制作一辆逼真的3D宝马M4级轿跑车模型，包括外观和内饰",
+      "kind": "原句节选",
+      "card": {
+        "label": "宝马M4",
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131706418529173504/img/yDANQ5C0KVDi-7Rc.jpg"
+      }
+    },
+    {
+      "id": "xa",
+      "group": "更多参考",
+      "tag": "城市文旅",
+      "title": "西安｜一碗长安",
+      "tip": "用【城市】的真实素材做 20 秒城市片。先列出能互相接上的三组轮廓或动作，如桥拱接碗沿、水纹接织纹。前 4 秒交代城市气质，中段在自然、街巷、手艺和食物之间切换，最后 4 秒回到能认出城市的全景。先按音乐重音做切点表，给每一镜标文件名、地名和帧数。参考片只借节奏。没有使用权的原声换成自有配乐。",
+      "url": "https://x.com/ShunqiW44615/status/2132032692707561819",
+      "handle": "@ShunqiW44615",
+      "sec": 20,
+      "at": "",
+      "video": "https://video.twimg.com/amplify_video/2132032426537086976/vid/avc1/1920x1080/706m9q6iYMvnqfqQ.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132032426537086976/img/o6FtwOFZ6o-a7h5a.jpg",
+      "industry": "城市文旅",
+      "seen": "约 1 秒山脊、4 秒肉夹馍、6 秒唐三彩、9 秒铠甲、11 秒灯笼、16 秒泼油、19 秒收题。主体外轮廓相接。",
+      "card": {
+        "label": "一碗长安"
+      }
+    },
+    {
+      "id": "dress",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "时装 · 红裙与雪山",
+      "tip": "用色彩对比让服装从环境里跳出来。保留面料和剪裁的真实细节，走动时不要改变衣长。",
+      "url": "https://x.com/ZainUlAbedien18/status/2131506805708902405",
+      "handle": "@ZainUlAbedien18",
+      "sec": 0,
+      "at": "",
+      "card": {
+        "label": "雪山红裙",
+        "note": "0:26",
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131506453949054976/img/oz_NBFfr7RZaPDHU.jpg"
+      }
+    },
+    {
+      "id": "hom",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "Homistry · 节日家装",
+      "tip": "用同一机位展示布置前后，固定门窗位置，只改变软装和光线，示意效果请标注。",
+      "url": "https://x.com/Homistryai/status/2131564525472424193",
+      "handle": "@Homistryai",
+      "sec": 0,
+      "at": "",
+      "card": {
+        "label": "节日家装",
+        "note": "0:29",
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131564226229768192/img/1Wlq3YzXRqS4dDo6.jpg"
+      }
+    },
+    {
+      "id": "vegas",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "城市夜色 · 游戏预告",
+      "tip": "让一件发光道具串起三块区域，按玩家真实路线移动，结尾停在进入游戏的瞬间。",
+      "url": "https://x.com/fromfiras/status/2131517845444161705",
+      "handle": "@fromfiras",
+      "sec": 0,
+      "at": ""
+    },
+    {
+      "id": "cap",
+      "group": "更多参考",
+      "tag": "专题",
+      "title": "录屏变成 20 秒广告",
+      "tip": "从一段录屏选出最短成功路径。保留选项、点击和结果，删去输入等待时间。",
+      "url": "https://x.com/takashiryj2/status/2131571112605778280",
+      "handle": "@takashiryj2",
+      "sec": 0,
+      "at": "",
+      "card": {
+        "label": "录屏",
+        "width": 74,
+        "note": "",
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131570152814903296/img/ON2UTpSQrAsln1hb.jpg"
+      }
+    },
+    {
+      "id": "pol",
+      "group": "跨平台",
+      "tag": "YouTube",
+      "title": "Polymorf · 频道宣传片的两次修改",
+      "url": "https://www.youtube.com/watch?v=6jlwy09uQfs&t=285s",
+      "handle": "Polymorf",
+      "seen": "在 04:45 对照初版，06:20 看五条反馈后的版本。",
+      "tip": "把产品放到有反光的地面上。进入主场景时让镜头真正穿过屏幕，最后并排检查修改前后各两秒。",
+      "metric": "255 次观看 · 14 赞",
+      "card": {
+        "label": "频道改片",
+        "note": "YouTube",
+        "cover": "https://i.ytimg.com/vi/6jlwy09uQfs/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "bei",
+      "group": "跨平台",
+      "tag": "微博",
+      "title": "贝壳财经 · 海浪与星辰",
+      "url": "https://weibo.com/2/detail/5375697637607220",
+      "handle": "贝壳财经",
+      "seen": "报道展示了以 Logo 为起点的 28 秒宣传片。",
+      "tip": "从品牌标志抽取一条曲线，先让它成为海浪，再化成星辰。最后让星点按原标志的真实轮廓归位。",
+      "metric": "399 次观看",
+      "card": {
+        "label": "贝壳财经",
+        "width": 32,
+        "note": "微博",
+        "cover": "https://wx1.sinaimg.cn/orj480/c2cd8d7bly1ijzb7lgx3aj20u01hcdiq.jpg"
+      }
+    },
+    {
+      "id": "chang",
+      "group": "跨平台",
+      "tag": "抖音",
+      "title": "长沙 · 90 秒城市片",
+      "url": "https://www.douyin.com/video/7718415182083141286",
+      "handle": "波哥说AI",
+      "seen": "90 秒的城市宣传片。",
+      "tip": "按清晨、午后和夜晚各选一处本地人熟悉的场景。用同一条江的不同光线串起时间。"
+    },
+    {
+      "id": "hz2",
+      "group": "跨平台",
+      "tag": "微博",
+      "title": "杭州 · 两种做法对照",
+      "url": "https://weibo.com/2/detail/5375426585428406",
+      "handle": "包容万物恒河水",
+      "seen": "对照 leonyann777 和图图 Elle 的两版，含与 X 杭州案例相同的素材。",
+      "tip": "同一批城市素材剪两版，一版用长镜头表现空间，一版用形状匹配转场。保持相同片尾，再比较城市辨识度。",
+      "card": {
+        "label": "两版杭州",
+        "note": "微博",
+        "cover": "https://wx4.sinaimg.cn/orj480/639b1bfbly1ijygbfst5uj21hc0u0q3i.jpg"
+      }
+    },
+    {
+      "id": "dou",
+      "group": "跨平台",
+      "tag": "抖音",
+      "title": "Astra · 限时概念广告",
+      "url": "https://www.douyin.com/video/7718400516912467236",
+      "handle": "地球生活的杨同学",
+      "seen": "创作者的非官方概念片。",
+      "tip": "用一个问题和一个答案组织短片。先给结果，倒回产品如何完成这件事，最后切回结果。",
+      "card": {
+        "label": "Astra · 限时概念片"
+      }
+    },
+    {
+      "id": "xa2",
+      "group": "跨平台",
+      "tag": "微博",
+      "title": "西安 · Ultra 版城市宣传片",
+      "url": "https://weibo.com/2/detail/5375695595243296",
+      "handle": "可總yyds",
+      "seen": "发布者说明为直接输出版本。",
+      "tip": "把一座古城从远景拍到街边的一双手，再回到夜色。核对地点、建筑时代与街巷方位。",
+      "metric": "256 次观看",
+      "card": {
+        "label": "西安漫游",
+        "note": "微博",
+        "cover": "https://wx4.sinaimg.cn/orj480/0071XpCBly1ijzb79bwjhj30zk0k0t90.jpg"
+      }
+    },
+    {
+      "id": "dn",
+      "group": "跨平台",
+      "tag": "抖音",
+      "title": "Astra · 从网球到湖泊",
+      "url": "https://www.douyin.com/video/7718268299830379426",
+      "handle": "Nuomi_AI_Captain",
+      "seen": "作者分享了让模型介绍自己的创作过程。",
+      "tip": "从一颗球的轨迹切到水面涟漪。让弧线和运动速度连续，在最后一圈浮出品牌名。"
+    }
+  ],
+  "tables": [
+    {
+      "columns": 3,
+      "ids": [
+        "0",
+        "hz",
+        "105",
+        "dress",
+        "892",
+        "lamp",
+        "592",
+        "889",
+        "964"
+      ]
+    },
+    {
+      "columns": 3,
+      "ids": [
+        "expo",
+        "1009",
+        "516",
+        "877",
+        "858",
+        "1038",
+        "473",
+        "869",
+        "416",
+        "bmw",
+        "hom",
+        "xa",
+        "66",
+        "1059",
+        "783"
+      ]
+    },
+    {
+      "columns": 3,
+      "ids": [
+        "874",
+        "257",
+        "328",
+        "350",
+        "370",
+        "428",
+        "882",
+        "477",
+        "293",
+        "tom",
+        "1096",
+        "1090"
+      ]
+    },
+    {
+      "columns": 3,
+      "ids": [
+        "2",
+        "8",
+        "6",
+        "22",
+        "17",
+        "27",
+        "58",
+        "115",
+        "62",
+        "682",
+        "sound",
+        "906",
+        "20",
+        "bnb",
+        "913"
+      ]
+    },
+    {
+      "columns": 3,
+      "ids": [
+        "417",
+        "145",
+        "836",
+        "13",
+        "37",
+        "237",
+        "139",
+        "854",
+        "83"
+      ]
+    },
+    {
+      "columns": 2,
+      "ids": [
+        "134",
+        "1103"
+      ]
+    },
+    {
+      "columns": 3,
+      "ids": [
+        "345",
+        "78",
+        "pol"
+      ]
+    },
+    {
+      "columns": 3,
+      "ids": [
+        "re",
+        "381",
+        "942"
+      ]
+    },
+    {
+      "columns": 4,
+      "ids": [
+        "249",
+        "353",
+        "1098",
+        "cap"
+      ]
+    },
+    {
+      "columns": 3,
+      "ids": [
+        "bei",
+        "xa2",
+        "hz2"
+      ]
+    }
+  ],
+  "links": [
+    "chang",
+    "dou",
+    "dn"
+  ],
+  "archived": [
+    "vegas"
+  ]
+}

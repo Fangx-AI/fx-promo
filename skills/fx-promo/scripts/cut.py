@@ -17,7 +17,7 @@ def main():
     check(not out.exists() and out.suffix.lower()=='.mp4','Choose an unused MP4 path')
     w,h=data.get('size',[1920,1080])
     fps=data.get('fps',30)
-    check(all(isinstance(n,int) and n>0 for n in [w,h,fps]) and w%2==h%2==0,'Need positive fps and even dimensions')
+    check(all(type(n) is int and n>0 for n in [w,h,fps]) and w%2==h%2==0,'Need positive fps and even dimensions')
     cmd=['ffmpeg','-loglevel','error','-n']
     filters=[]
     total=0
@@ -27,8 +27,9 @@ def main():
         src=(spec.parent/shot['src']).resolve(strict=True)
         image=src.suffix.lower() in ('.png','.jpg','.jpeg','.webp','.bmp')
         start=float(shot.get('in',0))
-        frames=int(shot['frames'])
-        check(frames>0 and math.isfinite(start) and start>=0,'Invalid shot time')
+        frames=shot.get('frames')
+        check(type(frames) is int and frames>0,'frames must be a positive integer')
+        check(math.isfinite(start) and start>=0,'Invalid shot time')
         total+=frames
         if image:
             check(start==0,'Images start at 0')
